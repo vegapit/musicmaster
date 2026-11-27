@@ -1,7 +1,7 @@
 extern crate musicmaster;
 
 use musicmaster::{Note, NoteLetter, NoteAccidental, Scale, Chord, Mode, ChordQuality, ChordPosition};
-use musicmaster::{all_note_letters, all_note_accidentals};
+use musicmaster::{all_note_letters, all_note_accidentals, get_mode_names};
 use std::convert::TryFrom;
 
 #[test]
@@ -85,4 +85,29 @@ fn all_major_modes() {
             }
         }
     }
+}
+#[test]
+fn get_notes_never_panics() {
+    let scales = ["Major","MelodicMinor","HarmonicMajor","HarmonicMinor","DoubleHarmonic","Diminished","WholeTone","Chromatic"];
+    for letter in all_note_letters() {
+        for accidental in all_note_accidentals() {
+            for name in scales.iter() {
+                let scale = Scale::try_from(*name).unwrap();
+                for degree in 0..get_mode_names(&scale).len() {
+                    for optimise in [true, false] {
+                        let mode = Mode::new(Note::new(letter, accidental), scale.clone(), degree);
+                        let notes = mode.get_notes(optimise);
+                        assert_eq!(notes.len(), mode.get_intervals().len() + 1);
+                    }
+                }
+            }
+        }
+    }
+}
+
+#[test]
+fn optimised_falls_back_when_no_single_accidental_spelling() {
+    let notes = Mode::new(Note::try_from("Gb").unwrap(), Scale::Major, 1).get_notes(true);
+    let names : Vec<String> = notes.iter().map(|n| n.to_string()).collect();
+    assert_eq!(names, vec!["Gb","Ab","A","Cb","Db","Eb","Fb"]);
 }

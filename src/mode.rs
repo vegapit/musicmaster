@@ -142,18 +142,16 @@ impl Mode {
             let mut target_note_letter = next_note_letter( &self.root_note.get_letter() );
             for i in 0..intervals.len() {
                 let note = intervals[i].apply( &res[i] );
-                if target_note_letter == note.get_letter() {
-                    res.push( note );
-                    target_note_letter = next_note_letter( &note.get_letter() );
+                let spelled = if target_note_letter == note.get_letter() {
+                    note
                 } else {
-                    for eq_note in note.equivalents().into_iter() {
-                        if target_note_letter == eq_note.get_letter() {
-                            res.push( eq_note );
-                            target_note_letter = next_note_letter( &eq_note.get_letter() );
-                            break;
-                        }
-                    }
-                }
+                    // Falls back to the unoptimised spelling when no single-accidental spelling fits the letter
+                    note.equivalents().into_iter()
+                        .find(|eq_note| eq_note.get_letter() == target_note_letter)
+                        .unwrap_or( note )
+                };
+                res.push( spelled );
+                target_note_letter = next_note_letter( &target_note_letter );
             }
         } else {
             for i in 0..intervals.len() {
