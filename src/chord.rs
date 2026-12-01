@@ -1,7 +1,8 @@
 use std::fmt;
 use std::convert::TryFrom;
 
-use crate::{Note, Interval};
+use crate::{Note, NoteAccidental, Interval, all_note_letters, all_note_accidentals};
+use crate::note::letter_position;
 
 #[derive(Debug, Copy, Clone)]
 pub enum ChordPosition {
@@ -89,6 +90,36 @@ impl fmt::Display for ChordQuality {
             Self::SuspendedTwoSuspendedFour => write!(f, "sus2sus4"),   
         }
     }
+}
+
+impl ChordQuality {
+    /// Letter steps above the root for each tone of the root-position chord
+    fn letter_steps(&self) -> Vec<usize> {
+        match self {
+            Self::Major | Self::Minor | Self::Diminished | Self::Augmented | Self::FlatFive => vec![0, 2, 4],
+            Self::SuspendedTwo | Self::SuspendedTwoFlatFive => vec![0, 1, 4],
+            Self::SuspendedFour => vec![0, 3, 4],
+            Self::SuspendedTwoSuspendedFour => vec![0, 1, 3, 4],
+            _ => vec![0, 2, 4, 6]
+        }
+    }
+}
+
+fn spell_on_letter(pitch: Note, target_position: usize, direction: NoteAccidental) -> Note {
+    let mut options : Vec<(usize, usize, Note)> = Vec::new();
+    for letter in all_note_letters() {
+        for accidental in all_note_accidentals() {
+            let note = Note::new( letter, accidental );
+            if note == pitch {
+                let gap = (letter_position(letter) + 7 - target_position) % 7;
+                let distance = gap.min( 7 - gap );
+                let rank = if accidental == NoteAccidental::Natural { 0 } else if accidental == direction { 1 } else { 2 };
+                options.push( (distance, rank, note) );
+            }
+        }
+    }
+    options.sort_by_key(|&(distance, rank, _)| (distance, rank));
+    options[0].2
 }
 
 #[derive(Debug, Clone)]
@@ -301,7 +332,17 @@ impl Chord{
         intervals
     }
 
-    /// Get the notes of the Chord
+    /// Get the notes of the Chord.
+    ///
+    /// Notes are spelled by letter from the root: stacked thirds for triads and sevenths
+    /// (Cm7 is C Eb G Bb, G dim is G Bb Db), and the seconds and fourths of the suspended
+    /// chords are spelled as such (Csus2 is C D G, Csus4 is C F G). The root keeps the
+    /// spelling it was given. Only single accidentals are used.
+    ///
+    /// When a tone would need a double accidental, it gets the single-accidental spelling
+    /// whose letter is closest to the one the chord calls for, a tie going to the root's
+    /// direction (flat for a flat root, sharp otherwise). For example Cdim7 is C Eb Gb A
+    /// instead of C Eb Gb Bbb, and D# major is D# G A# instead of D# F## A#.
     pub fn get_notes(&self) -> Vec<Note> { 
         let mut res = vec![ self.root_note.clone() ];
         let intervals = Self::new(self.root_note.clone(), self.quality.clone(), ChordPosition::Root ).get_intervals();
@@ -309,6 +350,14 @@ impl Chord{
             let note = intervals[i].apply( &res[i] );
             res.push( note );
         }
+        let root_position = letter_position( self.root_note.get_letter() );
+        let direction = if self.root_note.get_accidental() == NoteAccidental::Flat { NoteAccidental::Flat } else { NoteAccidental::Sharp };
+        let steps = self.quality.letter_steps();
+        let res : Vec<Note> = res.iter().zip(steps.iter())
+            .map(|(&pitch, &step)| {
+                if step == 0 { self.root_note } else { spell_on_letter( pitch, (root_position + step) % 7, direction ) }
+            })
+            .collect();
         let n = res.len();
         match self.position {
             ChordPosition::Root => res,

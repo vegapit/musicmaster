@@ -1,6 +1,7 @@
 use std::fmt;
 use std::convert::TryFrom;
-use crate::{Note, NoteLetter, NoteAccidental, Interval, Chord, all_note_letters, all_note_accidentals};
+use crate::{Note, NoteAccidental, Interval, Chord, all_note_letters, all_note_accidentals};
+use crate::note::letter_position;
 
 #[derive(Debug, PartialEq, Clone)]
 pub enum Scale{
@@ -246,10 +247,6 @@ impl Mode {
 }
 
 type SpellingCost = (usize, usize, usize, usize);
-
-fn letter_position(letter: NoteLetter) -> usize {
-    all_note_letters().iter().position(|&l| l == letter).unwrap()
-}
 
 fn spell_optimised(root: &Note, plain: &[Note]) -> Option<Vec<Note>> {
     let directions = match root.get_accidental() {

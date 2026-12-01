@@ -1,0 +1,1596 @@
+A Major Root: 9 1 4
+A Major FirstInversion: 1 4 9
+A Major SecondInversion: 4 9 1
+A Major ThirdInversion: 9 1 4
+A Minor Root: 9 0 4
+A Minor FirstInversion: 0 4 9
+A Minor SecondInversion: 4 9 0
+A Minor ThirdInversion: 9 0 4
+A Diminished Root: 9 0 3
+A Diminished FirstInversion: 0 3 9
+A Diminished SecondInversion: 3 9 0
+A Diminished ThirdInversion: 9 0 3
+A Augmented Root: 9 1 5
+A Augmented FirstInversion: 1 5 9
+A Augmented SecondInversion: 5 9 1
+A Augmented ThirdInversion: 9 1 5
+A SuspendedTwo Root: 9 11 4
+A SuspendedTwo FirstInversion: 11 4 9
+A SuspendedTwo SecondInversion: 4 9 11
+A SuspendedTwo ThirdInversion: 9 11 4
+A SuspendedFour Root: 9 2 4
+A SuspendedFour FirstInversion: 2 4 9
+A SuspendedFour SecondInversion: 4 9 2
+A SuspendedFour ThirdInversion: 9 2 4
+A FlatFive Root: 9 1 3
+A FlatFive FirstInversion: 1 3 9
+A FlatFive SecondInversion: 3 9 1
+A FlatFive ThirdInversion: 9 1 3
+A SuspendedTwoFlatFive Root: 9 11 3
+A SuspendedTwoFlatFive FirstInversion: 11 3 9
+A SuspendedTwoFlatFive SecondInversion: 3 9 11
+A SuspendedTwoFlatFive ThirdInversion: 9 11 3
+A DominantSeventh Root: 9 1 4 7
+A DominantSeventh FirstInversion: 1 4 7 9
+A DominantSeventh SecondInversion: 4 7 9 1
+A DominantSeventh ThirdInversion: 7 9 1 4
+A MajorSeventh Root: 9 1 4 8
+A MajorSeventh FirstInversion: 1 4 8 9
+A MajorSeventh SecondInversion: 4 8 9 1
+A MajorSeventh ThirdInversion: 8 9 1 4
+A MinorSeventh Root: 9 0 4 7
+A MinorSeventh FirstInversion: 0 4 7 9
+A MinorSeventh SecondInversion: 4 7 9 0
+A MinorSeventh ThirdInversion: 7 9 0 4
+A DiminishedSeventh Root: 9 0 3 6
+A DiminishedSeventh FirstInversion: 0 3 6 9
+A DiminishedSeventh SecondInversion: 3 6 9 0
+A DiminishedSeventh ThirdInversion: 6 9 0 3
+A AugmentedSeventh Root: 9 1 5 7
+A AugmentedSeventh FirstInversion: 1 5 7 9
+A AugmentedSeventh SecondInversion: 5 7 9 1
+A AugmentedSeventh ThirdInversion: 7 9 1 5
+A MajorSeventhFlatFive Root: 9 1 3 8
+A MajorSeventhFlatFive FirstInversion: 1 3 8 9
+A MajorSeventhFlatFive SecondInversion: 3 8 9 1
+A MajorSeventhFlatFive ThirdInversion: 8 9 1 3
+A MinorSeventhFlatFive Root: 9 0 3 7
+A MinorSeventhFlatFive FirstInversion: 0 3 7 9
+A MinorSeventhFlatFive SecondInversion: 3 7 9 0
+A MinorSeventhFlatFive ThirdInversion: 7 9 0 3
+A DominantSeventhFlatFive Root: 9 1 3 7
+A DominantSeventhFlatFive FirstInversion: 1 3 7 9
+A DominantSeventhFlatFive SecondInversion: 3 7 9 1
+A DominantSeventhFlatFive ThirdInversion: 7 9 1 3
+A MinorMajorSeventh Root: 9 0 4 8
+A MinorMajorSeventh FirstInversion: 0 4 8 9
+A MinorMajorSeventh SecondInversion: 4 8 9 0
+A MinorMajorSeventh ThirdInversion: 8 9 0 4
+A AugmentedMajorSeventh Root: 9 1 5 8
+A AugmentedMajorSeventh FirstInversion: 1 5 8 9
+A AugmentedMajorSeventh SecondInversion: 5 8 9 1
+A AugmentedMajorSeventh ThirdInversion: 8 9 1 5
+A SuspendedTwoSuspendedFour Root: 9 11 2 4
+A SuspendedTwoSuspendedFour FirstInversion: 11 2 4 9
+A SuspendedTwoSuspendedFour SecondInversion: 2 4 9 11
+A SuspendedTwoSuspendedFour ThirdInversion: 4 9 11 2
+Ab Major Root: 8 0 3
+Ab Major FirstInversion: 0 3 8
+Ab Major SecondInversion: 3 8 0
+Ab Major ThirdInversion: 8 0 3
+Ab Minor Root: 8 11 3
+Ab Minor FirstInversion: 11 3 8
+Ab Minor SecondInversion: 3 8 11
+Ab Minor ThirdInversion: 8 11 3
+Ab Diminished Root: 8 11 2
+Ab Diminished FirstInversion: 11 2 8
+Ab Diminished SecondInversion: 2 8 11
+Ab Diminished ThirdInversion: 8 11 2
+Ab Augmented Root: 8 0 4
+Ab Augmented FirstInversion: 0 4 8
+Ab Augmented SecondInversion: 4 8 0
+Ab Augmented ThirdInversion: 8 0 4
+Ab SuspendedTwo Root: 8 10 3
+Ab SuspendedTwo FirstInversion: 10 3 8
+Ab SuspendedTwo SecondInversion: 3 8 10
+Ab SuspendedTwo ThirdInversion: 8 10 3
+Ab SuspendedFour Root: 8 1 3
+Ab SuspendedFour FirstInversion: 1 3 8
+Ab SuspendedFour SecondInversion: 3 8 1
+Ab SuspendedFour ThirdInversion: 8 1 3
+Ab FlatFive Root: 8 0 2
+Ab FlatFive FirstInversion: 0 2 8
+Ab FlatFive SecondInversion: 2 8 0
+Ab FlatFive ThirdInversion: 8 0 2
+Ab SuspendedTwoFlatFive Root: 8 10 2
+Ab SuspendedTwoFlatFive FirstInversion: 10 2 8
+Ab SuspendedTwoFlatFive SecondInversion: 2 8 10
+Ab SuspendedTwoFlatFive ThirdInversion: 8 10 2
+Ab DominantSeventh Root: 8 0 3 6
+Ab DominantSeventh FirstInversion: 0 3 6 8
+Ab DominantSeventh SecondInversion: 3 6 8 0
+Ab DominantSeventh ThirdInversion: 6 8 0 3
+Ab MajorSeventh Root: 8 0 3 7
+Ab MajorSeventh FirstInversion: 0 3 7 8
+Ab MajorSeventh SecondInversion: 3 7 8 0
+Ab MajorSeventh ThirdInversion: 7 8 0 3
+Ab MinorSeventh Root: 8 11 3 6
+Ab MinorSeventh FirstInversion: 11 3 6 8
+Ab MinorSeventh SecondInversion: 3 6 8 11
+Ab MinorSeventh ThirdInversion: 6 8 11 3
+Ab DiminishedSeventh Root: 8 11 2 5
+Ab DiminishedSeventh FirstInversion: 11 2 5 8
+Ab DiminishedSeventh SecondInversion: 2 5 8 11
+Ab DiminishedSeventh ThirdInversion: 5 8 11 2
+Ab AugmentedSeventh Root: 8 0 4 6
+Ab AugmentedSeventh FirstInversion: 0 4 6 8
+Ab AugmentedSeventh SecondInversion: 4 6 8 0
+Ab AugmentedSeventh ThirdInversion: 6 8 0 4
+Ab MajorSeventhFlatFive Root: 8 0 2 7
+Ab MajorSeventhFlatFive FirstInversion: 0 2 7 8
+Ab MajorSeventhFlatFive SecondInversion: 2 7 8 0
+Ab MajorSeventhFlatFive ThirdInversion: 7 8 0 2
+Ab MinorSeventhFlatFive Root: 8 11 2 6
+Ab MinorSeventhFlatFive FirstInversion: 11 2 6 8
+Ab MinorSeventhFlatFive SecondInversion: 2 6 8 11
+Ab MinorSeventhFlatFive ThirdInversion: 6 8 11 2
+Ab DominantSeventhFlatFive Root: 8 0 2 6
+Ab DominantSeventhFlatFive FirstInversion: 0 2 6 8
+Ab DominantSeventhFlatFive SecondInversion: 2 6 8 0
+Ab DominantSeventhFlatFive ThirdInversion: 6 8 0 2
+Ab MinorMajorSeventh Root: 8 11 3 7
+Ab MinorMajorSeventh FirstInversion: 11 3 7 8
+Ab MinorMajorSeventh SecondInversion: 3 7 8 11
+Ab MinorMajorSeventh ThirdInversion: 7 8 11 3
+Ab AugmentedMajorSeventh Root: 8 0 4 7
+Ab AugmentedMajorSeventh FirstInversion: 0 4 7 8
+Ab AugmentedMajorSeventh SecondInversion: 4 7 8 0
+Ab AugmentedMajorSeventh ThirdInversion: 7 8 0 4
+Ab SuspendedTwoSuspendedFour Root: 8 10 1 3
+Ab SuspendedTwoSuspendedFour FirstInversion: 10 1 3 8
+Ab SuspendedTwoSuspendedFour SecondInversion: 1 3 8 10
+Ab SuspendedTwoSuspendedFour ThirdInversion: 3 8 10 1
+A# Major Root: 10 2 5
+A# Major FirstInversion: 2 5 10
+A# Major SecondInversion: 5 10 2
+A# Major ThirdInversion: 10 2 5
+A# Minor Root: 10 1 5
+A# Minor FirstInversion: 1 5 10
+A# Minor SecondInversion: 5 10 1
+A# Minor ThirdInversion: 10 1 5
+A# Diminished Root: 10 1 4
+A# Diminished FirstInversion: 1 4 10
+A# Diminished SecondInversion: 4 10 1
+A# Diminished ThirdInversion: 10 1 4
+A# Augmented Root: 10 2 6
+A# Augmented FirstInversion: 2 6 10
+A# Augmented SecondInversion: 6 10 2
+A# Augmented ThirdInversion: 10 2 6
+A# SuspendedTwo Root: 10 0 5
+A# SuspendedTwo FirstInversion: 0 5 10
+A# SuspendedTwo SecondInversion: 5 10 0
+A# SuspendedTwo ThirdInversion: 10 0 5
+A# SuspendedFour Root: 10 3 5
+A# SuspendedFour FirstInversion: 3 5 10
+A# SuspendedFour SecondInversion: 5 10 3
+A# SuspendedFour ThirdInversion: 10 3 5
+A# FlatFive Root: 10 2 4
+A# FlatFive FirstInversion: 2 4 10
+A# FlatFive SecondInversion: 4 10 2
+A# FlatFive ThirdInversion: 10 2 4
+A# SuspendedTwoFlatFive Root: 10 0 4
+A# SuspendedTwoFlatFive FirstInversion: 0 4 10
+A# SuspendedTwoFlatFive SecondInversion: 4 10 0
+A# SuspendedTwoFlatFive ThirdInversion: 10 0 4
+A# DominantSeventh Root: 10 2 5 8
+A# DominantSeventh FirstInversion: 2 5 8 10
+A# DominantSeventh SecondInversion: 5 8 10 2
+A# DominantSeventh ThirdInversion: 8 10 2 5
+A# MajorSeventh Root: 10 2 5 9
+A# MajorSeventh FirstInversion: 2 5 9 10
+A# MajorSeventh SecondInversion: 5 9 10 2
+A# MajorSeventh ThirdInversion: 9 10 2 5
+A# MinorSeventh Root: 10 1 5 8
+A# MinorSeventh FirstInversion: 1 5 8 10
+A# MinorSeventh SecondInversion: 5 8 10 1
+A# MinorSeventh ThirdInversion: 8 10 1 5
+A# DiminishedSeventh Root: 10 1 4 7
+A# DiminishedSeventh FirstInversion: 1 4 7 10
+A# DiminishedSeventh SecondInversion: 4 7 10 1
+A# DiminishedSeventh ThirdInversion: 7 10 1 4
+A# AugmentedSeventh Root: 10 2 6 8
+A# AugmentedSeventh FirstInversion: 2 6 8 10
+A# AugmentedSeventh SecondInversion: 6 8 10 2
+A# AugmentedSeventh ThirdInversion: 8 10 2 6
+A# MajorSeventhFlatFive Root: 10 2 4 9
+A# MajorSeventhFlatFive FirstInversion: 2 4 9 10
+A# MajorSeventhFlatFive SecondInversion: 4 9 10 2
+A# MajorSeventhFlatFive ThirdInversion: 9 10 2 4
+A# MinorSeventhFlatFive Root: 10 1 4 8
+A# MinorSeventhFlatFive FirstInversion: 1 4 8 10
+A# MinorSeventhFlatFive SecondInversion: 4 8 10 1
+A# MinorSeventhFlatFive ThirdInversion: 8 10 1 4
+A# DominantSeventhFlatFive Root: 10 2 4 8
+A# DominantSeventhFlatFive FirstInversion: 2 4 8 10
+A# DominantSeventhFlatFive SecondInversion: 4 8 10 2
+A# DominantSeventhFlatFive ThirdInversion: 8 10 2 4
+A# MinorMajorSeventh Root: 10 1 5 9
+A# MinorMajorSeventh FirstInversion: 1 5 9 10
+A# MinorMajorSeventh SecondInversion: 5 9 10 1
+A# MinorMajorSeventh ThirdInversion: 9 10 1 5
+A# AugmentedMajorSeventh Root: 10 2 6 9
+A# AugmentedMajorSeventh FirstInversion: 2 6 9 10
+A# AugmentedMajorSeventh SecondInversion: 6 9 10 2
+A# AugmentedMajorSeventh ThirdInversion: 9 10 2 6
+A# SuspendedTwoSuspendedFour Root: 10 0 3 5
+A# SuspendedTwoSuspendedFour FirstInversion: 0 3 5 10
+A# SuspendedTwoSuspendedFour SecondInversion: 3 5 10 0
+A# SuspendedTwoSuspendedFour ThirdInversion: 5 10 0 3
+B Major Root: 11 3 6
+B Major FirstInversion: 3 6 11
+B Major SecondInversion: 6 11 3
+B Major ThirdInversion: 11 3 6
+B Minor Root: 11 2 6
+B Minor FirstInversion: 2 6 11
+B Minor SecondInversion: 6 11 2
+B Minor ThirdInversion: 11 2 6
+B Diminished Root: 11 2 5
+B Diminished FirstInversion: 2 5 11
+B Diminished SecondInversion: 5 11 2
+B Diminished ThirdInversion: 11 2 5
+B Augmented Root: 11 3 7
+B Augmented FirstInversion: 3 7 11
+B Augmented SecondInversion: 7 11 3
+B Augmented ThirdInversion: 11 3 7
+B SuspendedTwo Root: 11 1 6
+B SuspendedTwo FirstInversion: 1 6 11
+B SuspendedTwo SecondInversion: 6 11 1
+B SuspendedTwo ThirdInversion: 11 1 6
+B SuspendedFour Root: 11 4 6
+B SuspendedFour FirstInversion: 4 6 11
+B SuspendedFour SecondInversion: 6 11 4
+B SuspendedFour ThirdInversion: 11 4 6
+B FlatFive Root: 11 3 5
+B FlatFive FirstInversion: 3 5 11
+B FlatFive SecondInversion: 5 11 3
+B FlatFive ThirdInversion: 11 3 5
+B SuspendedTwoFlatFive Root: 11 1 5
+B SuspendedTwoFlatFive FirstInversion: 1 5 11
+B SuspendedTwoFlatFive SecondInversion: 5 11 1
+B SuspendedTwoFlatFive ThirdInversion: 11 1 5
+B DominantSeventh Root: 11 3 6 9
+B DominantSeventh FirstInversion: 3 6 9 11
+B DominantSeventh SecondInversion: 6 9 11 3
+B DominantSeventh ThirdInversion: 9 11 3 6
+B MajorSeventh Root: 11 3 6 10
+B MajorSeventh FirstInversion: 3 6 10 11
+B MajorSeventh SecondInversion: 6 10 11 3
+B MajorSeventh ThirdInversion: 10 11 3 6
+B MinorSeventh Root: 11 2 6 9
+B MinorSeventh FirstInversion: 2 6 9 11
+B MinorSeventh SecondInversion: 6 9 11 2
+B MinorSeventh ThirdInversion: 9 11 2 6
+B DiminishedSeventh Root: 11 2 5 8
+B DiminishedSeventh FirstInversion: 2 5 8 11
+B DiminishedSeventh SecondInversion: 5 8 11 2
+B DiminishedSeventh ThirdInversion: 8 11 2 5
+B AugmentedSeventh Root: 11 3 7 9
+B AugmentedSeventh FirstInversion: 3 7 9 11
+B AugmentedSeventh SecondInversion: 7 9 11 3
+B AugmentedSeventh ThirdInversion: 9 11 3 7
+B MajorSeventhFlatFive Root: 11 3 5 10
+B MajorSeventhFlatFive FirstInversion: 3 5 10 11
+B MajorSeventhFlatFive SecondInversion: 5 10 11 3
+B MajorSeventhFlatFive ThirdInversion: 10 11 3 5
+B MinorSeventhFlatFive Root: 11 2 5 9
+B MinorSeventhFlatFive FirstInversion: 2 5 9 11
+B MinorSeventhFlatFive SecondInversion: 5 9 11 2
+B MinorSeventhFlatFive ThirdInversion: 9 11 2 5
+B DominantSeventhFlatFive Root: 11 3 5 9
+B DominantSeventhFlatFive FirstInversion: 3 5 9 11
+B DominantSeventhFlatFive SecondInversion: 5 9 11 3
+B DominantSeventhFlatFive ThirdInversion: 9 11 3 5
+B MinorMajorSeventh Root: 11 2 6 10
+B MinorMajorSeventh FirstInversion: 2 6 10 11
+B MinorMajorSeventh SecondInversion: 6 10 11 2
+B MinorMajorSeventh ThirdInversion: 10 11 2 6
+B AugmentedMajorSeventh Root: 11 3 7 10
+B AugmentedMajorSeventh FirstInversion: 3 7 10 11
+B AugmentedMajorSeventh SecondInversion: 7 10 11 3
+B AugmentedMajorSeventh ThirdInversion: 10 11 3 7
+B SuspendedTwoSuspendedFour Root: 11 1 4 6
+B SuspendedTwoSuspendedFour FirstInversion: 1 4 6 11
+B SuspendedTwoSuspendedFour SecondInversion: 4 6 11 1
+B SuspendedTwoSuspendedFour ThirdInversion: 6 11 1 4
+Bb Major Root: 10 2 5
+Bb Major FirstInversion: 2 5 10
+Bb Major SecondInversion: 5 10 2
+Bb Major ThirdInversion: 10 2 5
+Bb Minor Root: 10 1 5
+Bb Minor FirstInversion: 1 5 10
+Bb Minor SecondInversion: 5 10 1
+Bb Minor ThirdInversion: 10 1 5
+Bb Diminished Root: 10 1 4
+Bb Diminished FirstInversion: 1 4 10
+Bb Diminished SecondInversion: 4 10 1
+Bb Diminished ThirdInversion: 10 1 4
+Bb Augmented Root: 10 2 6
+Bb Augmented FirstInversion: 2 6 10
+Bb Augmented SecondInversion: 6 10 2
+Bb Augmented ThirdInversion: 10 2 6
+Bb SuspendedTwo Root: 10 0 5
+Bb SuspendedTwo FirstInversion: 0 5 10
+Bb SuspendedTwo SecondInversion: 5 10 0
+Bb SuspendedTwo ThirdInversion: 10 0 5
+Bb SuspendedFour Root: 10 3 5
+Bb SuspendedFour FirstInversion: 3 5 10
+Bb SuspendedFour SecondInversion: 5 10 3
+Bb SuspendedFour ThirdInversion: 10 3 5
+Bb FlatFive Root: 10 2 4
+Bb FlatFive FirstInversion: 2 4 10
+Bb FlatFive SecondInversion: 4 10 2
+Bb FlatFive ThirdInversion: 10 2 4
+Bb SuspendedTwoFlatFive Root: 10 0 4
+Bb SuspendedTwoFlatFive FirstInversion: 0 4 10
+Bb SuspendedTwoFlatFive SecondInversion: 4 10 0
+Bb SuspendedTwoFlatFive ThirdInversion: 10 0 4
+Bb DominantSeventh Root: 10 2 5 8
+Bb DominantSeventh FirstInversion: 2 5 8 10
+Bb DominantSeventh SecondInversion: 5 8 10 2
+Bb DominantSeventh ThirdInversion: 8 10 2 5
+Bb MajorSeventh Root: 10 2 5 9
+Bb MajorSeventh FirstInversion: 2 5 9 10
+Bb MajorSeventh SecondInversion: 5 9 10 2
+Bb MajorSeventh ThirdInversion: 9 10 2 5
+Bb MinorSeventh Root: 10 1 5 8
+Bb MinorSeventh FirstInversion: 1 5 8 10
+Bb MinorSeventh SecondInversion: 5 8 10 1
+Bb MinorSeventh ThirdInversion: 8 10 1 5
+Bb DiminishedSeventh Root: 10 1 4 7
+Bb DiminishedSeventh FirstInversion: 1 4 7 10
+Bb DiminishedSeventh SecondInversion: 4 7 10 1
+Bb DiminishedSeventh ThirdInversion: 7 10 1 4
+Bb AugmentedSeventh Root: 10 2 6 8
+Bb AugmentedSeventh FirstInversion: 2 6 8 10
+Bb AugmentedSeventh SecondInversion: 6 8 10 2
+Bb AugmentedSeventh ThirdInversion: 8 10 2 6
+Bb MajorSeventhFlatFive Root: 10 2 4 9
+Bb MajorSeventhFlatFive FirstInversion: 2 4 9 10
+Bb MajorSeventhFlatFive SecondInversion: 4 9 10 2
+Bb MajorSeventhFlatFive ThirdInversion: 9 10 2 4
+Bb MinorSeventhFlatFive Root: 10 1 4 8
+Bb MinorSeventhFlatFive FirstInversion: 1 4 8 10
+Bb MinorSeventhFlatFive SecondInversion: 4 8 10 1
+Bb MinorSeventhFlatFive ThirdInversion: 8 10 1 4
+Bb DominantSeventhFlatFive Root: 10 2 4 8
+Bb DominantSeventhFlatFive FirstInversion: 2 4 8 10
+Bb DominantSeventhFlatFive SecondInversion: 4 8 10 2
+Bb DominantSeventhFlatFive ThirdInversion: 8 10 2 4
+Bb MinorMajorSeventh Root: 10 1 5 9
+Bb MinorMajorSeventh FirstInversion: 1 5 9 10
+Bb MinorMajorSeventh SecondInversion: 5 9 10 1
+Bb MinorMajorSeventh ThirdInversion: 9 10 1 5
+Bb AugmentedMajorSeventh Root: 10 2 6 9
+Bb AugmentedMajorSeventh FirstInversion: 2 6 9 10
+Bb AugmentedMajorSeventh SecondInversion: 6 9 10 2
+Bb AugmentedMajorSeventh ThirdInversion: 9 10 2 6
+Bb SuspendedTwoSuspendedFour Root: 10 0 3 5
+Bb SuspendedTwoSuspendedFour FirstInversion: 0 3 5 10
+Bb SuspendedTwoSuspendedFour SecondInversion: 3 5 10 0
+Bb SuspendedTwoSuspendedFour ThirdInversion: 5 10 0 3
+B# Major Root: 0 4 7
+B# Major FirstInversion: 4 7 0
+B# Major SecondInversion: 7 0 4
+B# Major ThirdInversion: 0 4 7
+B# Minor Root: 0 3 7
+B# Minor FirstInversion: 3 7 0
+B# Minor SecondInversion: 7 0 3
+B# Minor ThirdInversion: 0 3 7
+B# Diminished Root: 0 3 6
+B# Diminished FirstInversion: 3 6 0
+B# Diminished SecondInversion: 6 0 3
+B# Diminished ThirdInversion: 0 3 6
+B# Augmented Root: 0 4 8
+B# Augmented FirstInversion: 4 8 0
+B# Augmented SecondInversion: 8 0 4
+B# Augmented ThirdInversion: 0 4 8
+B# SuspendedTwo Root: 0 2 7
+B# SuspendedTwo FirstInversion: 2 7 0
+B# SuspendedTwo SecondInversion: 7 0 2
+B# SuspendedTwo ThirdInversion: 0 2 7
+B# SuspendedFour Root: 0 5 7
+B# SuspendedFour FirstInversion: 5 7 0
+B# SuspendedFour SecondInversion: 7 0 5
+B# SuspendedFour ThirdInversion: 0 5 7
+B# FlatFive Root: 0 4 6
+B# FlatFive FirstInversion: 4 6 0
+B# FlatFive SecondInversion: 6 0 4
+B# FlatFive ThirdInversion: 0 4 6
+B# SuspendedTwoFlatFive Root: 0 2 6
+B# SuspendedTwoFlatFive FirstInversion: 2 6 0
+B# SuspendedTwoFlatFive SecondInversion: 6 0 2
+B# SuspendedTwoFlatFive ThirdInversion: 0 2 6
+B# DominantSeventh Root: 0 4 7 10
+B# DominantSeventh FirstInversion: 4 7 10 0
+B# DominantSeventh SecondInversion: 7 10 0 4
+B# DominantSeventh ThirdInversion: 10 0 4 7
+B# MajorSeventh Root: 0 4 7 11
+B# MajorSeventh FirstInversion: 4 7 11 0
+B# MajorSeventh SecondInversion: 7 11 0 4
+B# MajorSeventh ThirdInversion: 11 0 4 7
+B# MinorSeventh Root: 0 3 7 10
+B# MinorSeventh FirstInversion: 3 7 10 0
+B# MinorSeventh SecondInversion: 7 10 0 3
+B# MinorSeventh ThirdInversion: 10 0 3 7
+B# DiminishedSeventh Root: 0 3 6 9
+B# DiminishedSeventh FirstInversion: 3 6 9 0
+B# DiminishedSeventh SecondInversion: 6 9 0 3
+B# DiminishedSeventh ThirdInversion: 9 0 3 6
+B# AugmentedSeventh Root: 0 4 8 10
+B# AugmentedSeventh FirstInversion: 4 8 10 0
+B# AugmentedSeventh SecondInversion: 8 10 0 4
+B# AugmentedSeventh ThirdInversion: 10 0 4 8
+B# MajorSeventhFlatFive Root: 0 4 6 11
+B# MajorSeventhFlatFive FirstInversion: 4 6 11 0
+B# MajorSeventhFlatFive SecondInversion: 6 11 0 4
+B# MajorSeventhFlatFive ThirdInversion: 11 0 4 6
+B# MinorSeventhFlatFive Root: 0 3 6 10
+B# MinorSeventhFlatFive FirstInversion: 3 6 10 0
+B# MinorSeventhFlatFive SecondInversion: 6 10 0 3
+B# MinorSeventhFlatFive ThirdInversion: 10 0 3 6
+B# DominantSeventhFlatFive Root: 0 4 6 10
+B# DominantSeventhFlatFive FirstInversion: 4 6 10 0
+B# DominantSeventhFlatFive SecondInversion: 6 10 0 4
+B# DominantSeventhFlatFive ThirdInversion: 10 0 4 6
+B# MinorMajorSeventh Root: 0 3 7 11
+B# MinorMajorSeventh FirstInversion: 3 7 11 0
+B# MinorMajorSeventh SecondInversion: 7 11 0 3
+B# MinorMajorSeventh ThirdInversion: 11 0 3 7
+B# AugmentedMajorSeventh Root: 0 4 8 11
+B# AugmentedMajorSeventh FirstInversion: 4 8 11 0
+B# AugmentedMajorSeventh SecondInversion: 8 11 0 4
+B# AugmentedMajorSeventh ThirdInversion: 11 0 4 8
+B# SuspendedTwoSuspendedFour Root: 0 2 5 7
+B# SuspendedTwoSuspendedFour FirstInversion: 2 5 7 0
+B# SuspendedTwoSuspendedFour SecondInversion: 5 7 0 2
+B# SuspendedTwoSuspendedFour ThirdInversion: 7 0 2 5
+C Major Root: 0 4 7
+C Major FirstInversion: 4 7 0
+C Major SecondInversion: 7 0 4
+C Major ThirdInversion: 0 4 7
+C Minor Root: 0 3 7
+C Minor FirstInversion: 3 7 0
+C Minor SecondInversion: 7 0 3
+C Minor ThirdInversion: 0 3 7
+C Diminished Root: 0 3 6
+C Diminished FirstInversion: 3 6 0
+C Diminished SecondInversion: 6 0 3
+C Diminished ThirdInversion: 0 3 6
+C Augmented Root: 0 4 8
+C Augmented FirstInversion: 4 8 0
+C Augmented SecondInversion: 8 0 4
+C Augmented ThirdInversion: 0 4 8
+C SuspendedTwo Root: 0 2 7
+C SuspendedTwo FirstInversion: 2 7 0
+C SuspendedTwo SecondInversion: 7 0 2
+C SuspendedTwo ThirdInversion: 0 2 7
+C SuspendedFour Root: 0 5 7
+C SuspendedFour FirstInversion: 5 7 0
+C SuspendedFour SecondInversion: 7 0 5
+C SuspendedFour ThirdInversion: 0 5 7
+C FlatFive Root: 0 4 6
+C FlatFive FirstInversion: 4 6 0
+C FlatFive SecondInversion: 6 0 4
+C FlatFive ThirdInversion: 0 4 6
+C SuspendedTwoFlatFive Root: 0 2 6
+C SuspendedTwoFlatFive FirstInversion: 2 6 0
+C SuspendedTwoFlatFive SecondInversion: 6 0 2
+C SuspendedTwoFlatFive ThirdInversion: 0 2 6
+C DominantSeventh Root: 0 4 7 10
+C DominantSeventh FirstInversion: 4 7 10 0
+C DominantSeventh SecondInversion: 7 10 0 4
+C DominantSeventh ThirdInversion: 10 0 4 7
+C MajorSeventh Root: 0 4 7 11
+C MajorSeventh FirstInversion: 4 7 11 0
+C MajorSeventh SecondInversion: 7 11 0 4
+C MajorSeventh ThirdInversion: 11 0 4 7
+C MinorSeventh Root: 0 3 7 10
+C MinorSeventh FirstInversion: 3 7 10 0
+C MinorSeventh SecondInversion: 7 10 0 3
+C MinorSeventh ThirdInversion: 10 0 3 7
+C DiminishedSeventh Root: 0 3 6 9
+C DiminishedSeventh FirstInversion: 3 6 9 0
+C DiminishedSeventh SecondInversion: 6 9 0 3
+C DiminishedSeventh ThirdInversion: 9 0 3 6
+C AugmentedSeventh Root: 0 4 8 10
+C AugmentedSeventh FirstInversion: 4 8 10 0
+C AugmentedSeventh SecondInversion: 8 10 0 4
+C AugmentedSeventh ThirdInversion: 10 0 4 8
+C MajorSeventhFlatFive Root: 0 4 6 11
+C MajorSeventhFlatFive FirstInversion: 4 6 11 0
+C MajorSeventhFlatFive SecondInversion: 6 11 0 4
+C MajorSeventhFlatFive ThirdInversion: 11 0 4 6
+C MinorSeventhFlatFive Root: 0 3 6 10
+C MinorSeventhFlatFive FirstInversion: 3 6 10 0
+C MinorSeventhFlatFive SecondInversion: 6 10 0 3
+C MinorSeventhFlatFive ThirdInversion: 10 0 3 6
+C DominantSeventhFlatFive Root: 0 4 6 10
+C DominantSeventhFlatFive FirstInversion: 4 6 10 0
+C DominantSeventhFlatFive SecondInversion: 6 10 0 4
+C DominantSeventhFlatFive ThirdInversion: 10 0 4 6
+C MinorMajorSeventh Root: 0 3 7 11
+C MinorMajorSeventh FirstInversion: 3 7 11 0
+C MinorMajorSeventh SecondInversion: 7 11 0 3
+C MinorMajorSeventh ThirdInversion: 11 0 3 7
+C AugmentedMajorSeventh Root: 0 4 8 11
+C AugmentedMajorSeventh FirstInversion: 4 8 11 0
+C AugmentedMajorSeventh SecondInversion: 8 11 0 4
+C AugmentedMajorSeventh ThirdInversion: 11 0 4 8
+C SuspendedTwoSuspendedFour Root: 0 2 5 7
+C SuspendedTwoSuspendedFour FirstInversion: 2 5 7 0
+C SuspendedTwoSuspendedFour SecondInversion: 5 7 0 2
+C SuspendedTwoSuspendedFour ThirdInversion: 7 0 2 5
+Cb Major Root: 11 3 6
+Cb Major FirstInversion: 3 6 11
+Cb Major SecondInversion: 6 11 3
+Cb Major ThirdInversion: 11 3 6
+Cb Minor Root: 11 2 6
+Cb Minor FirstInversion: 2 6 11
+Cb Minor SecondInversion: 6 11 2
+Cb Minor ThirdInversion: 11 2 6
+Cb Diminished Root: 11 2 5
+Cb Diminished FirstInversion: 2 5 11
+Cb Diminished SecondInversion: 5 11 2
+Cb Diminished ThirdInversion: 11 2 5
+Cb Augmented Root: 11 3 7
+Cb Augmented FirstInversion: 3 7 11
+Cb Augmented SecondInversion: 7 11 3
+Cb Augmented ThirdInversion: 11 3 7
+Cb SuspendedTwo Root: 11 1 6
+Cb SuspendedTwo FirstInversion: 1 6 11
+Cb SuspendedTwo SecondInversion: 6 11 1
+Cb SuspendedTwo ThirdInversion: 11 1 6
+Cb SuspendedFour Root: 11 4 6
+Cb SuspendedFour FirstInversion: 4 6 11
+Cb SuspendedFour SecondInversion: 6 11 4
+Cb SuspendedFour ThirdInversion: 11 4 6
+Cb FlatFive Root: 11 3 5
+Cb FlatFive FirstInversion: 3 5 11
+Cb FlatFive SecondInversion: 5 11 3
+Cb FlatFive ThirdInversion: 11 3 5
+Cb SuspendedTwoFlatFive Root: 11 1 5
+Cb SuspendedTwoFlatFive FirstInversion: 1 5 11
+Cb SuspendedTwoFlatFive SecondInversion: 5 11 1
+Cb SuspendedTwoFlatFive ThirdInversion: 11 1 5
+Cb DominantSeventh Root: 11 3 6 9
+Cb DominantSeventh FirstInversion: 3 6 9 11
+Cb DominantSeventh SecondInversion: 6 9 11 3
+Cb DominantSeventh ThirdInversion: 9 11 3 6
+Cb MajorSeventh Root: 11 3 6 10
+Cb MajorSeventh FirstInversion: 3 6 10 11
+Cb MajorSeventh SecondInversion: 6 10 11 3
+Cb MajorSeventh ThirdInversion: 10 11 3 6
+Cb MinorSeventh Root: 11 2 6 9
+Cb MinorSeventh FirstInversion: 2 6 9 11
+Cb MinorSeventh SecondInversion: 6 9 11 2
+Cb MinorSeventh ThirdInversion: 9 11 2 6
+Cb DiminishedSeventh Root: 11 2 5 8
+Cb DiminishedSeventh FirstInversion: 2 5 8 11
+Cb DiminishedSeventh SecondInversion: 5 8 11 2
+Cb DiminishedSeventh ThirdInversion: 8 11 2 5
+Cb AugmentedSeventh Root: 11 3 7 9
+Cb AugmentedSeventh FirstInversion: 3 7 9 11
+Cb AugmentedSeventh SecondInversion: 7 9 11 3
+Cb AugmentedSeventh ThirdInversion: 9 11 3 7
+Cb MajorSeventhFlatFive Root: 11 3 5 10
+Cb MajorSeventhFlatFive FirstInversion: 3 5 10 11
+Cb MajorSeventhFlatFive SecondInversion: 5 10 11 3
+Cb MajorSeventhFlatFive ThirdInversion: 10 11 3 5
+Cb MinorSeventhFlatFive Root: 11 2 5 9
+Cb MinorSeventhFlatFive FirstInversion: 2 5 9 11
+Cb MinorSeventhFlatFive SecondInversion: 5 9 11 2
+Cb MinorSeventhFlatFive ThirdInversion: 9 11 2 5
+Cb DominantSeventhFlatFive Root: 11 3 5 9
+Cb DominantSeventhFlatFive FirstInversion: 3 5 9 11
+Cb DominantSeventhFlatFive SecondInversion: 5 9 11 3
+Cb DominantSeventhFlatFive ThirdInversion: 9 11 3 5
+Cb MinorMajorSeventh Root: 11 2 6 10
+Cb MinorMajorSeventh FirstInversion: 2 6 10 11
+Cb MinorMajorSeventh SecondInversion: 6 10 11 2
+Cb MinorMajorSeventh ThirdInversion: 10 11 2 6
+Cb AugmentedMajorSeventh Root: 11 3 7 10
+Cb AugmentedMajorSeventh FirstInversion: 3 7 10 11
+Cb AugmentedMajorSeventh SecondInversion: 7 10 11 3
+Cb AugmentedMajorSeventh ThirdInversion: 10 11 3 7
+Cb SuspendedTwoSuspendedFour Root: 11 1 4 6
+Cb SuspendedTwoSuspendedFour FirstInversion: 1 4 6 11
+Cb SuspendedTwoSuspendedFour SecondInversion: 4 6 11 1
+Cb SuspendedTwoSuspendedFour ThirdInversion: 6 11 1 4
+C# Major Root: 1 5 8
+C# Major FirstInversion: 5 8 1
+C# Major SecondInversion: 8 1 5
+C# Major ThirdInversion: 1 5 8
+C# Minor Root: 1 4 8
+C# Minor FirstInversion: 4 8 1
+C# Minor SecondInversion: 8 1 4
+C# Minor ThirdInversion: 1 4 8
+C# Diminished Root: 1 4 7
+C# Diminished FirstInversion: 4 7 1
+C# Diminished SecondInversion: 7 1 4
+C# Diminished ThirdInversion: 1 4 7
+C# Augmented Root: 1 5 9
+C# Augmented FirstInversion: 5 9 1
+C# Augmented SecondInversion: 9 1 5
+C# Augmented ThirdInversion: 1 5 9
+C# SuspendedTwo Root: 1 3 8
+C# SuspendedTwo FirstInversion: 3 8 1
+C# SuspendedTwo SecondInversion: 8 1 3
+C# SuspendedTwo ThirdInversion: 1 3 8
+C# SuspendedFour Root: 1 6 8
+C# SuspendedFour FirstInversion: 6 8 1
+C# SuspendedFour SecondInversion: 8 1 6
+C# SuspendedFour ThirdInversion: 1 6 8
+C# FlatFive Root: 1 5 7
+C# FlatFive FirstInversion: 5 7 1
+C# FlatFive SecondInversion: 7 1 5
+C# FlatFive ThirdInversion: 1 5 7
+C# SuspendedTwoFlatFive Root: 1 3 7
+C# SuspendedTwoFlatFive FirstInversion: 3 7 1
+C# SuspendedTwoFlatFive SecondInversion: 7 1 3
+C# SuspendedTwoFlatFive ThirdInversion: 1 3 7
+C# DominantSeventh Root: 1 5 8 11
+C# DominantSeventh FirstInversion: 5 8 11 1
+C# DominantSeventh SecondInversion: 8 11 1 5
+C# DominantSeventh ThirdInversion: 11 1 5 8
+C# MajorSeventh Root: 1 5 8 0
+C# MajorSeventh FirstInversion: 5 8 0 1
+C# MajorSeventh SecondInversion: 8 0 1 5
+C# MajorSeventh ThirdInversion: 0 1 5 8
+C# MinorSeventh Root: 1 4 8 11
+C# MinorSeventh FirstInversion: 4 8 11 1
+C# MinorSeventh SecondInversion: 8 11 1 4
+C# MinorSeventh ThirdInversion: 11 1 4 8
+C# DiminishedSeventh Root: 1 4 7 10
+C# DiminishedSeventh FirstInversion: 4 7 10 1
+C# DiminishedSeventh SecondInversion: 7 10 1 4
+C# DiminishedSeventh ThirdInversion: 10 1 4 7
+C# AugmentedSeventh Root: 1 5 9 11
+C# AugmentedSeventh FirstInversion: 5 9 11 1
+C# AugmentedSeventh SecondInversion: 9 11 1 5
+C# AugmentedSeventh ThirdInversion: 11 1 5 9
+C# MajorSeventhFlatFive Root: 1 5 7 0
+C# MajorSeventhFlatFive FirstInversion: 5 7 0 1
+C# MajorSeventhFlatFive SecondInversion: 7 0 1 5
+C# MajorSeventhFlatFive ThirdInversion: 0 1 5 7
+C# MinorSeventhFlatFive Root: 1 4 7 11
+C# MinorSeventhFlatFive FirstInversion: 4 7 11 1
+C# MinorSeventhFlatFive SecondInversion: 7 11 1 4
+C# MinorSeventhFlatFive ThirdInversion: 11 1 4 7
+C# DominantSeventhFlatFive Root: 1 5 7 11
+C# DominantSeventhFlatFive FirstInversion: 5 7 11 1
+C# DominantSeventhFlatFive SecondInversion: 7 11 1 5
+C# DominantSeventhFlatFive ThirdInversion: 11 1 5 7
+C# MinorMajorSeventh Root: 1 4 8 0
+C# MinorMajorSeventh FirstInversion: 4 8 0 1
+C# MinorMajorSeventh SecondInversion: 8 0 1 4
+C# MinorMajorSeventh ThirdInversion: 0 1 4 8
+C# AugmentedMajorSeventh Root: 1 5 9 0
+C# AugmentedMajorSeventh FirstInversion: 5 9 0 1
+C# AugmentedMajorSeventh SecondInversion: 9 0 1 5
+C# AugmentedMajorSeventh ThirdInversion: 0 1 5 9
+C# SuspendedTwoSuspendedFour Root: 1 3 6 8
+C# SuspendedTwoSuspendedFour FirstInversion: 3 6 8 1
+C# SuspendedTwoSuspendedFour SecondInversion: 6 8 1 3
+C# SuspendedTwoSuspendedFour ThirdInversion: 8 1 3 6
+D Major Root: 2 6 9
+D Major FirstInversion: 6 9 2
+D Major SecondInversion: 9 2 6
+D Major ThirdInversion: 2 6 9
+D Minor Root: 2 5 9
+D Minor FirstInversion: 5 9 2
+D Minor SecondInversion: 9 2 5
+D Minor ThirdInversion: 2 5 9
+D Diminished Root: 2 5 8
+D Diminished FirstInversion: 5 8 2
+D Diminished SecondInversion: 8 2 5
+D Diminished ThirdInversion: 2 5 8
+D Augmented Root: 2 6 10
+D Augmented FirstInversion: 6 10 2
+D Augmented SecondInversion: 10 2 6
+D Augmented ThirdInversion: 2 6 10
+D SuspendedTwo Root: 2 4 9
+D SuspendedTwo FirstInversion: 4 9 2
+D SuspendedTwo SecondInversion: 9 2 4
+D SuspendedTwo ThirdInversion: 2 4 9
+D SuspendedFour Root: 2 7 9
+D SuspendedFour FirstInversion: 7 9 2
+D SuspendedFour SecondInversion: 9 2 7
+D SuspendedFour ThirdInversion: 2 7 9
+D FlatFive Root: 2 6 8
+D FlatFive FirstInversion: 6 8 2
+D FlatFive SecondInversion: 8 2 6
+D FlatFive ThirdInversion: 2 6 8
+D SuspendedTwoFlatFive Root: 2 4 8
+D SuspendedTwoFlatFive FirstInversion: 4 8 2
+D SuspendedTwoFlatFive SecondInversion: 8 2 4
+D SuspendedTwoFlatFive ThirdInversion: 2 4 8
+D DominantSeventh Root: 2 6 9 0
+D DominantSeventh FirstInversion: 6 9 0 2
+D DominantSeventh SecondInversion: 9 0 2 6
+D DominantSeventh ThirdInversion: 0 2 6 9
+D MajorSeventh Root: 2 6 9 1
+D MajorSeventh FirstInversion: 6 9 1 2
+D MajorSeventh SecondInversion: 9 1 2 6
+D MajorSeventh ThirdInversion: 1 2 6 9
+D MinorSeventh Root: 2 5 9 0
+D MinorSeventh FirstInversion: 5 9 0 2
+D MinorSeventh SecondInversion: 9 0 2 5
+D MinorSeventh ThirdInversion: 0 2 5 9
+D DiminishedSeventh Root: 2 5 8 11
+D DiminishedSeventh FirstInversion: 5 8 11 2
+D DiminishedSeventh SecondInversion: 8 11 2 5
+D DiminishedSeventh ThirdInversion: 11 2 5 8
+D AugmentedSeventh Root: 2 6 10 0
+D AugmentedSeventh FirstInversion: 6 10 0 2
+D AugmentedSeventh SecondInversion: 10 0 2 6
+D AugmentedSeventh ThirdInversion: 0 2 6 10
+D MajorSeventhFlatFive Root: 2 6 8 1
+D MajorSeventhFlatFive FirstInversion: 6 8 1 2
+D MajorSeventhFlatFive SecondInversion: 8 1 2 6
+D MajorSeventhFlatFive ThirdInversion: 1 2 6 8
+D MinorSeventhFlatFive Root: 2 5 8 0
+D MinorSeventhFlatFive FirstInversion: 5 8 0 2
+D MinorSeventhFlatFive SecondInversion: 8 0 2 5
+D MinorSeventhFlatFive ThirdInversion: 0 2 5 8
+D DominantSeventhFlatFive Root: 2 6 8 0
+D DominantSeventhFlatFive FirstInversion: 6 8 0 2
+D DominantSeventhFlatFive SecondInversion: 8 0 2 6
+D DominantSeventhFlatFive ThirdInversion: 0 2 6 8
+D MinorMajorSeventh Root: 2 5 9 1
+D MinorMajorSeventh FirstInversion: 5 9 1 2
+D MinorMajorSeventh SecondInversion: 9 1 2 5
+D MinorMajorSeventh ThirdInversion: 1 2 5 9
+D AugmentedMajorSeventh Root: 2 6 10 1
+D AugmentedMajorSeventh FirstInversion: 6 10 1 2
+D AugmentedMajorSeventh SecondInversion: 10 1 2 6
+D AugmentedMajorSeventh ThirdInversion: 1 2 6 10
+D SuspendedTwoSuspendedFour Root: 2 4 7 9
+D SuspendedTwoSuspendedFour FirstInversion: 4 7 9 2
+D SuspendedTwoSuspendedFour SecondInversion: 7 9 2 4
+D SuspendedTwoSuspendedFour ThirdInversion: 9 2 4 7
+Db Major Root: 1 5 8
+Db Major FirstInversion: 5 8 1
+Db Major SecondInversion: 8 1 5
+Db Major ThirdInversion: 1 5 8
+Db Minor Root: 1 4 8
+Db Minor FirstInversion: 4 8 1
+Db Minor SecondInversion: 8 1 4
+Db Minor ThirdInversion: 1 4 8
+Db Diminished Root: 1 4 7
+Db Diminished FirstInversion: 4 7 1
+Db Diminished SecondInversion: 7 1 4
+Db Diminished ThirdInversion: 1 4 7
+Db Augmented Root: 1 5 9
+Db Augmented FirstInversion: 5 9 1
+Db Augmented SecondInversion: 9 1 5
+Db Augmented ThirdInversion: 1 5 9
+Db SuspendedTwo Root: 1 3 8
+Db SuspendedTwo FirstInversion: 3 8 1
+Db SuspendedTwo SecondInversion: 8 1 3
+Db SuspendedTwo ThirdInversion: 1 3 8
+Db SuspendedFour Root: 1 6 8
+Db SuspendedFour FirstInversion: 6 8 1
+Db SuspendedFour SecondInversion: 8 1 6
+Db SuspendedFour ThirdInversion: 1 6 8
+Db FlatFive Root: 1 5 7
+Db FlatFive FirstInversion: 5 7 1
+Db FlatFive SecondInversion: 7 1 5
+Db FlatFive ThirdInversion: 1 5 7
+Db SuspendedTwoFlatFive Root: 1 3 7
+Db SuspendedTwoFlatFive FirstInversion: 3 7 1
+Db SuspendedTwoFlatFive SecondInversion: 7 1 3
+Db SuspendedTwoFlatFive ThirdInversion: 1 3 7
+Db DominantSeventh Root: 1 5 8 11
+Db DominantSeventh FirstInversion: 5 8 11 1
+Db DominantSeventh SecondInversion: 8 11 1 5
+Db DominantSeventh ThirdInversion: 11 1 5 8
+Db MajorSeventh Root: 1 5 8 0
+Db MajorSeventh FirstInversion: 5 8 0 1
+Db MajorSeventh SecondInversion: 8 0 1 5
+Db MajorSeventh ThirdInversion: 0 1 5 8
+Db MinorSeventh Root: 1 4 8 11
+Db MinorSeventh FirstInversion: 4 8 11 1
+Db MinorSeventh SecondInversion: 8 11 1 4
+Db MinorSeventh ThirdInversion: 11 1 4 8
+Db DiminishedSeventh Root: 1 4 7 10
+Db DiminishedSeventh FirstInversion: 4 7 10 1
+Db DiminishedSeventh SecondInversion: 7 10 1 4
+Db DiminishedSeventh ThirdInversion: 10 1 4 7
+Db AugmentedSeventh Root: 1 5 9 11
+Db AugmentedSeventh FirstInversion: 5 9 11 1
+Db AugmentedSeventh SecondInversion: 9 11 1 5
+Db AugmentedSeventh ThirdInversion: 11 1 5 9
+Db MajorSeventhFlatFive Root: 1 5 7 0
+Db MajorSeventhFlatFive FirstInversion: 5 7 0 1
+Db MajorSeventhFlatFive SecondInversion: 7 0 1 5
+Db MajorSeventhFlatFive ThirdInversion: 0 1 5 7
+Db MinorSeventhFlatFive Root: 1 4 7 11
+Db MinorSeventhFlatFive FirstInversion: 4 7 11 1
+Db MinorSeventhFlatFive SecondInversion: 7 11 1 4
+Db MinorSeventhFlatFive ThirdInversion: 11 1 4 7
+Db DominantSeventhFlatFive Root: 1 5 7 11
+Db DominantSeventhFlatFive FirstInversion: 5 7 11 1
+Db DominantSeventhFlatFive SecondInversion: 7 11 1 5
+Db DominantSeventhFlatFive ThirdInversion: 11 1 5 7
+Db MinorMajorSeventh Root: 1 4 8 0
+Db MinorMajorSeventh FirstInversion: 4 8 0 1
+Db MinorMajorSeventh SecondInversion: 8 0 1 4
+Db MinorMajorSeventh ThirdInversion: 0 1 4 8
+Db AugmentedMajorSeventh Root: 1 5 9 0
+Db AugmentedMajorSeventh FirstInversion: 5 9 0 1
+Db AugmentedMajorSeventh SecondInversion: 9 0 1 5
+Db AugmentedMajorSeventh ThirdInversion: 0 1 5 9
+Db SuspendedTwoSuspendedFour Root: 1 3 6 8
+Db SuspendedTwoSuspendedFour FirstInversion: 3 6 8 1
+Db SuspendedTwoSuspendedFour SecondInversion: 6 8 1 3
+Db SuspendedTwoSuspendedFour ThirdInversion: 8 1 3 6
+D# Major Root: 3 7 10
+D# Major FirstInversion: 7 10 3
+D# Major SecondInversion: 10 3 7
+D# Major ThirdInversion: 3 7 10
+D# Minor Root: 3 6 10
+D# Minor FirstInversion: 6 10 3
+D# Minor SecondInversion: 10 3 6
+D# Minor ThirdInversion: 3 6 10
+D# Diminished Root: 3 6 9
+D# Diminished FirstInversion: 6 9 3
+D# Diminished SecondInversion: 9 3 6
+D# Diminished ThirdInversion: 3 6 9
+D# Augmented Root: 3 7 11
+D# Augmented FirstInversion: 7 11 3
+D# Augmented SecondInversion: 11 3 7
+D# Augmented ThirdInversion: 3 7 11
+D# SuspendedTwo Root: 3 5 10
+D# SuspendedTwo FirstInversion: 5 10 3
+D# SuspendedTwo SecondInversion: 10 3 5
+D# SuspendedTwo ThirdInversion: 3 5 10
+D# SuspendedFour Root: 3 8 10
+D# SuspendedFour FirstInversion: 8 10 3
+D# SuspendedFour SecondInversion: 10 3 8
+D# SuspendedFour ThirdInversion: 3 8 10
+D# FlatFive Root: 3 7 9
+D# FlatFive FirstInversion: 7 9 3
+D# FlatFive SecondInversion: 9 3 7
+D# FlatFive ThirdInversion: 3 7 9
+D# SuspendedTwoFlatFive Root: 3 5 9
+D# SuspendedTwoFlatFive FirstInversion: 5 9 3
+D# SuspendedTwoFlatFive SecondInversion: 9 3 5
+D# SuspendedTwoFlatFive ThirdInversion: 3 5 9
+D# DominantSeventh Root: 3 7 10 1
+D# DominantSeventh FirstInversion: 7 10 1 3
+D# DominantSeventh SecondInversion: 10 1 3 7
+D# DominantSeventh ThirdInversion: 1 3 7 10
+D# MajorSeventh Root: 3 7 10 2
+D# MajorSeventh FirstInversion: 7 10 2 3
+D# MajorSeventh SecondInversion: 10 2 3 7
+D# MajorSeventh ThirdInversion: 2 3 7 10
+D# MinorSeventh Root: 3 6 10 1
+D# MinorSeventh FirstInversion: 6 10 1 3
+D# MinorSeventh SecondInversion: 10 1 3 6
+D# MinorSeventh ThirdInversion: 1 3 6 10
+D# DiminishedSeventh Root: 3 6 9 0
+D# DiminishedSeventh FirstInversion: 6 9 0 3
+D# DiminishedSeventh SecondInversion: 9 0 3 6
+D# DiminishedSeventh ThirdInversion: 0 3 6 9
+D# AugmentedSeventh Root: 3 7 11 1
+D# AugmentedSeventh FirstInversion: 7 11 1 3
+D# AugmentedSeventh SecondInversion: 11 1 3 7
+D# AugmentedSeventh ThirdInversion: 1 3 7 11
+D# MajorSeventhFlatFive Root: 3 7 9 2
+D# MajorSeventhFlatFive FirstInversion: 7 9 2 3
+D# MajorSeventhFlatFive SecondInversion: 9 2 3 7
+D# MajorSeventhFlatFive ThirdInversion: 2 3 7 9
+D# MinorSeventhFlatFive Root: 3 6 9 1
+D# MinorSeventhFlatFive FirstInversion: 6 9 1 3
+D# MinorSeventhFlatFive SecondInversion: 9 1 3 6
+D# MinorSeventhFlatFive ThirdInversion: 1 3 6 9
+D# DominantSeventhFlatFive Root: 3 7 9 1
+D# DominantSeventhFlatFive FirstInversion: 7 9 1 3
+D# DominantSeventhFlatFive SecondInversion: 9 1 3 7
+D# DominantSeventhFlatFive ThirdInversion: 1 3 7 9
+D# MinorMajorSeventh Root: 3 6 10 2
+D# MinorMajorSeventh FirstInversion: 6 10 2 3
+D# MinorMajorSeventh SecondInversion: 10 2 3 6
+D# MinorMajorSeventh ThirdInversion: 2 3 6 10
+D# AugmentedMajorSeventh Root: 3 7 11 2
+D# AugmentedMajorSeventh FirstInversion: 7 11 2 3
+D# AugmentedMajorSeventh SecondInversion: 11 2 3 7
+D# AugmentedMajorSeventh ThirdInversion: 2 3 7 11
+D# SuspendedTwoSuspendedFour Root: 3 5 8 10
+D# SuspendedTwoSuspendedFour FirstInversion: 5 8 10 3
+D# SuspendedTwoSuspendedFour SecondInversion: 8 10 3 5
+D# SuspendedTwoSuspendedFour ThirdInversion: 10 3 5 8
+E Major Root: 4 8 11
+E Major FirstInversion: 8 11 4
+E Major SecondInversion: 11 4 8
+E Major ThirdInversion: 4 8 11
+E Minor Root: 4 7 11
+E Minor FirstInversion: 7 11 4
+E Minor SecondInversion: 11 4 7
+E Minor ThirdInversion: 4 7 11
+E Diminished Root: 4 7 10
+E Diminished FirstInversion: 7 10 4
+E Diminished SecondInversion: 10 4 7
+E Diminished ThirdInversion: 4 7 10
+E Augmented Root: 4 8 0
+E Augmented FirstInversion: 8 0 4
+E Augmented SecondInversion: 0 4 8
+E Augmented ThirdInversion: 4 8 0
+E SuspendedTwo Root: 4 6 11
+E SuspendedTwo FirstInversion: 6 11 4
+E SuspendedTwo SecondInversion: 11 4 6
+E SuspendedTwo ThirdInversion: 4 6 11
+E SuspendedFour Root: 4 9 11
+E SuspendedFour FirstInversion: 9 11 4
+E SuspendedFour SecondInversion: 11 4 9
+E SuspendedFour ThirdInversion: 4 9 11
+E FlatFive Root: 4 8 10
+E FlatFive FirstInversion: 8 10 4
+E FlatFive SecondInversion: 10 4 8
+E FlatFive ThirdInversion: 4 8 10
+E SuspendedTwoFlatFive Root: 4 6 10
+E SuspendedTwoFlatFive FirstInversion: 6 10 4
+E SuspendedTwoFlatFive SecondInversion: 10 4 6
+E SuspendedTwoFlatFive ThirdInversion: 4 6 10
+E DominantSeventh Root: 4 8 11 2
+E DominantSeventh FirstInversion: 8 11 2 4
+E DominantSeventh SecondInversion: 11 2 4 8
+E DominantSeventh ThirdInversion: 2 4 8 11
+E MajorSeventh Root: 4 8 11 3
+E MajorSeventh FirstInversion: 8 11 3 4
+E MajorSeventh SecondInversion: 11 3 4 8
+E MajorSeventh ThirdInversion: 3 4 8 11
+E MinorSeventh Root: 4 7 11 2
+E MinorSeventh FirstInversion: 7 11 2 4
+E MinorSeventh SecondInversion: 11 2 4 7
+E MinorSeventh ThirdInversion: 2 4 7 11
+E DiminishedSeventh Root: 4 7 10 1
+E DiminishedSeventh FirstInversion: 7 10 1 4
+E DiminishedSeventh SecondInversion: 10 1 4 7
+E DiminishedSeventh ThirdInversion: 1 4 7 10
+E AugmentedSeventh Root: 4 8 0 2
+E AugmentedSeventh FirstInversion: 8 0 2 4
+E AugmentedSeventh SecondInversion: 0 2 4 8
+E AugmentedSeventh ThirdInversion: 2 4 8 0
+E MajorSeventhFlatFive Root: 4 8 10 3
+E MajorSeventhFlatFive FirstInversion: 8 10 3 4
+E MajorSeventhFlatFive SecondInversion: 10 3 4 8
+E MajorSeventhFlatFive ThirdInversion: 3 4 8 10
+E MinorSeventhFlatFive Root: 4 7 10 2
+E MinorSeventhFlatFive FirstInversion: 7 10 2 4
+E MinorSeventhFlatFive SecondInversion: 10 2 4 7
+E MinorSeventhFlatFive ThirdInversion: 2 4 7 10
+E DominantSeventhFlatFive Root: 4 8 10 2
+E DominantSeventhFlatFive FirstInversion: 8 10 2 4
+E DominantSeventhFlatFive SecondInversion: 10 2 4 8
+E DominantSeventhFlatFive ThirdInversion: 2 4 8 10
+E MinorMajorSeventh Root: 4 7 11 3
+E MinorMajorSeventh FirstInversion: 7 11 3 4
+E MinorMajorSeventh SecondInversion: 11 3 4 7
+E MinorMajorSeventh ThirdInversion: 3 4 7 11
+E AugmentedMajorSeventh Root: 4 8 0 3
+E AugmentedMajorSeventh FirstInversion: 8 0 3 4
+E AugmentedMajorSeventh SecondInversion: 0 3 4 8
+E AugmentedMajorSeventh ThirdInversion: 3 4 8 0
+E SuspendedTwoSuspendedFour Root: 4 6 9 11
+E SuspendedTwoSuspendedFour FirstInversion: 6 9 11 4
+E SuspendedTwoSuspendedFour SecondInversion: 9 11 4 6
+E SuspendedTwoSuspendedFour ThirdInversion: 11 4 6 9
+Eb Major Root: 3 7 10
+Eb Major FirstInversion: 7 10 3
+Eb Major SecondInversion: 10 3 7
+Eb Major ThirdInversion: 3 7 10
+Eb Minor Root: 3 6 10
+Eb Minor FirstInversion: 6 10 3
+Eb Minor SecondInversion: 10 3 6
+Eb Minor ThirdInversion: 3 6 10
+Eb Diminished Root: 3 6 9
+Eb Diminished FirstInversion: 6 9 3
+Eb Diminished SecondInversion: 9 3 6
+Eb Diminished ThirdInversion: 3 6 9
+Eb Augmented Root: 3 7 11
+Eb Augmented FirstInversion: 7 11 3
+Eb Augmented SecondInversion: 11 3 7
+Eb Augmented ThirdInversion: 3 7 11
+Eb SuspendedTwo Root: 3 5 10
+Eb SuspendedTwo FirstInversion: 5 10 3
+Eb SuspendedTwo SecondInversion: 10 3 5
+Eb SuspendedTwo ThirdInversion: 3 5 10
+Eb SuspendedFour Root: 3 8 10
+Eb SuspendedFour FirstInversion: 8 10 3
+Eb SuspendedFour SecondInversion: 10 3 8
+Eb SuspendedFour ThirdInversion: 3 8 10
+Eb FlatFive Root: 3 7 9
+Eb FlatFive FirstInversion: 7 9 3
+Eb FlatFive SecondInversion: 9 3 7
+Eb FlatFive ThirdInversion: 3 7 9
+Eb SuspendedTwoFlatFive Root: 3 5 9
+Eb SuspendedTwoFlatFive FirstInversion: 5 9 3
+Eb SuspendedTwoFlatFive SecondInversion: 9 3 5
+Eb SuspendedTwoFlatFive ThirdInversion: 3 5 9
+Eb DominantSeventh Root: 3 7 10 1
+Eb DominantSeventh FirstInversion: 7 10 1 3
+Eb DominantSeventh SecondInversion: 10 1 3 7
+Eb DominantSeventh ThirdInversion: 1 3 7 10
+Eb MajorSeventh Root: 3 7 10 2
+Eb MajorSeventh FirstInversion: 7 10 2 3
+Eb MajorSeventh SecondInversion: 10 2 3 7
+Eb MajorSeventh ThirdInversion: 2 3 7 10
+Eb MinorSeventh Root: 3 6 10 1
+Eb MinorSeventh FirstInversion: 6 10 1 3
+Eb MinorSeventh SecondInversion: 10 1 3 6
+Eb MinorSeventh ThirdInversion: 1 3 6 10
+Eb DiminishedSeventh Root: 3 6 9 0
+Eb DiminishedSeventh FirstInversion: 6 9 0 3
+Eb DiminishedSeventh SecondInversion: 9 0 3 6
+Eb DiminishedSeventh ThirdInversion: 0 3 6 9
+Eb AugmentedSeventh Root: 3 7 11 1
+Eb AugmentedSeventh FirstInversion: 7 11 1 3
+Eb AugmentedSeventh SecondInversion: 11 1 3 7
+Eb AugmentedSeventh ThirdInversion: 1 3 7 11
+Eb MajorSeventhFlatFive Root: 3 7 9 2
+Eb MajorSeventhFlatFive FirstInversion: 7 9 2 3
+Eb MajorSeventhFlatFive SecondInversion: 9 2 3 7
+Eb MajorSeventhFlatFive ThirdInversion: 2 3 7 9
+Eb MinorSeventhFlatFive Root: 3 6 9 1
+Eb MinorSeventhFlatFive FirstInversion: 6 9 1 3
+Eb MinorSeventhFlatFive SecondInversion: 9 1 3 6
+Eb MinorSeventhFlatFive ThirdInversion: 1 3 6 9
+Eb DominantSeventhFlatFive Root: 3 7 9 1
+Eb DominantSeventhFlatFive FirstInversion: 7 9 1 3
+Eb DominantSeventhFlatFive SecondInversion: 9 1 3 7
+Eb DominantSeventhFlatFive ThirdInversion: 1 3 7 9
+Eb MinorMajorSeventh Root: 3 6 10 2
+Eb MinorMajorSeventh FirstInversion: 6 10 2 3
+Eb MinorMajorSeventh SecondInversion: 10 2 3 6
+Eb MinorMajorSeventh ThirdInversion: 2 3 6 10
+Eb AugmentedMajorSeventh Root: 3 7 11 2
+Eb AugmentedMajorSeventh FirstInversion: 7 11 2 3
+Eb AugmentedMajorSeventh SecondInversion: 11 2 3 7
+Eb AugmentedMajorSeventh ThirdInversion: 2 3 7 11
+Eb SuspendedTwoSuspendedFour Root: 3 5 8 10
+Eb SuspendedTwoSuspendedFour FirstInversion: 5 8 10 3
+Eb SuspendedTwoSuspendedFour SecondInversion: 8 10 3 5
+Eb SuspendedTwoSuspendedFour ThirdInversion: 10 3 5 8
+E# Major Root: 5 9 0
+E# Major FirstInversion: 9 0 5
+E# Major SecondInversion: 0 5 9
+E# Major ThirdInversion: 5 9 0
+E# Minor Root: 5 8 0
+E# Minor FirstInversion: 8 0 5
+E# Minor SecondInversion: 0 5 8
+E# Minor ThirdInversion: 5 8 0
+E# Diminished Root: 5 8 11
+E# Diminished FirstInversion: 8 11 5
+E# Diminished SecondInversion: 11 5 8
+E# Diminished ThirdInversion: 5 8 11
+E# Augmented Root: 5 9 1
+E# Augmented FirstInversion: 9 1 5
+E# Augmented SecondInversion: 1 5 9
+E# Augmented ThirdInversion: 5 9 1
+E# SuspendedTwo Root: 5 7 0
+E# SuspendedTwo FirstInversion: 7 0 5
+E# SuspendedTwo SecondInversion: 0 5 7
+E# SuspendedTwo ThirdInversion: 5 7 0
+E# SuspendedFour Root: 5 10 0
+E# SuspendedFour FirstInversion: 10 0 5
+E# SuspendedFour SecondInversion: 0 5 10
+E# SuspendedFour ThirdInversion: 5 10 0
+E# FlatFive Root: 5 9 11
+E# FlatFive FirstInversion: 9 11 5
+E# FlatFive SecondInversion: 11 5 9
+E# FlatFive ThirdInversion: 5 9 11
+E# SuspendedTwoFlatFive Root: 5 7 11
+E# SuspendedTwoFlatFive FirstInversion: 7 11 5
+E# SuspendedTwoFlatFive SecondInversion: 11 5 7
+E# SuspendedTwoFlatFive ThirdInversion: 5 7 11
+E# DominantSeventh Root: 5 9 0 3
+E# DominantSeventh FirstInversion: 9 0 3 5
+E# DominantSeventh SecondInversion: 0 3 5 9
+E# DominantSeventh ThirdInversion: 3 5 9 0
+E# MajorSeventh Root: 5 9 0 4
+E# MajorSeventh FirstInversion: 9 0 4 5
+E# MajorSeventh SecondInversion: 0 4 5 9
+E# MajorSeventh ThirdInversion: 4 5 9 0
+E# MinorSeventh Root: 5 8 0 3
+E# MinorSeventh FirstInversion: 8 0 3 5
+E# MinorSeventh SecondInversion: 0 3 5 8
+E# MinorSeventh ThirdInversion: 3 5 8 0
+E# DiminishedSeventh Root: 5 8 11 2
+E# DiminishedSeventh FirstInversion: 8 11 2 5
+E# DiminishedSeventh SecondInversion: 11 2 5 8
+E# DiminishedSeventh ThirdInversion: 2 5 8 11
+E# AugmentedSeventh Root: 5 9 1 3
+E# AugmentedSeventh FirstInversion: 9 1 3 5
+E# AugmentedSeventh SecondInversion: 1 3 5 9
+E# AugmentedSeventh ThirdInversion: 3 5 9 1
+E# MajorSeventhFlatFive Root: 5 9 11 4
+E# MajorSeventhFlatFive FirstInversion: 9 11 4 5
+E# MajorSeventhFlatFive SecondInversion: 11 4 5 9
+E# MajorSeventhFlatFive ThirdInversion: 4 5 9 11
+E# MinorSeventhFlatFive Root: 5 8 11 3
+E# MinorSeventhFlatFive FirstInversion: 8 11 3 5
+E# MinorSeventhFlatFive SecondInversion: 11 3 5 8
+E# MinorSeventhFlatFive ThirdInversion: 3 5 8 11
+E# DominantSeventhFlatFive Root: 5 9 11 3
+E# DominantSeventhFlatFive FirstInversion: 9 11 3 5
+E# DominantSeventhFlatFive SecondInversion: 11 3 5 9
+E# DominantSeventhFlatFive ThirdInversion: 3 5 9 11
+E# MinorMajorSeventh Root: 5 8 0 4
+E# MinorMajorSeventh FirstInversion: 8 0 4 5
+E# MinorMajorSeventh SecondInversion: 0 4 5 8
+E# MinorMajorSeventh ThirdInversion: 4 5 8 0
+E# AugmentedMajorSeventh Root: 5 9 1 4
+E# AugmentedMajorSeventh FirstInversion: 9 1 4 5
+E# AugmentedMajorSeventh SecondInversion: 1 4 5 9
+E# AugmentedMajorSeventh ThirdInversion: 4 5 9 1
+E# SuspendedTwoSuspendedFour Root: 5 7 10 0
+E# SuspendedTwoSuspendedFour FirstInversion: 7 10 0 5
+E# SuspendedTwoSuspendedFour SecondInversion: 10 0 5 7
+E# SuspendedTwoSuspendedFour ThirdInversion: 0 5 7 10
+F Major Root: 5 9 0
+F Major FirstInversion: 9 0 5
+F Major SecondInversion: 0 5 9
+F Major ThirdInversion: 5 9 0
+F Minor Root: 5 8 0
+F Minor FirstInversion: 8 0 5
+F Minor SecondInversion: 0 5 8
+F Minor ThirdInversion: 5 8 0
+F Diminished Root: 5 8 11
+F Diminished FirstInversion: 8 11 5
+F Diminished SecondInversion: 11 5 8
+F Diminished ThirdInversion: 5 8 11
+F Augmented Root: 5 9 1
+F Augmented FirstInversion: 9 1 5
+F Augmented SecondInversion: 1 5 9
+F Augmented ThirdInversion: 5 9 1
+F SuspendedTwo Root: 5 7 0
+F SuspendedTwo FirstInversion: 7 0 5
+F SuspendedTwo SecondInversion: 0 5 7
+F SuspendedTwo ThirdInversion: 5 7 0
+F SuspendedFour Root: 5 10 0
+F SuspendedFour FirstInversion: 10 0 5
+F SuspendedFour SecondInversion: 0 5 10
+F SuspendedFour ThirdInversion: 5 10 0
+F FlatFive Root: 5 9 11
+F FlatFive FirstInversion: 9 11 5
+F FlatFive SecondInversion: 11 5 9
+F FlatFive ThirdInversion: 5 9 11
+F SuspendedTwoFlatFive Root: 5 7 11
+F SuspendedTwoFlatFive FirstInversion: 7 11 5
+F SuspendedTwoFlatFive SecondInversion: 11 5 7
+F SuspendedTwoFlatFive ThirdInversion: 5 7 11
+F DominantSeventh Root: 5 9 0 3
+F DominantSeventh FirstInversion: 9 0 3 5
+F DominantSeventh SecondInversion: 0 3 5 9
+F DominantSeventh ThirdInversion: 3 5 9 0
+F MajorSeventh Root: 5 9 0 4
+F MajorSeventh FirstInversion: 9 0 4 5
+F MajorSeventh SecondInversion: 0 4 5 9
+F MajorSeventh ThirdInversion: 4 5 9 0
+F MinorSeventh Root: 5 8 0 3
+F MinorSeventh FirstInversion: 8 0 3 5
+F MinorSeventh SecondInversion: 0 3 5 8
+F MinorSeventh ThirdInversion: 3 5 8 0
+F DiminishedSeventh Root: 5 8 11 2
+F DiminishedSeventh FirstInversion: 8 11 2 5
+F DiminishedSeventh SecondInversion: 11 2 5 8
+F DiminishedSeventh ThirdInversion: 2 5 8 11
+F AugmentedSeventh Root: 5 9 1 3
+F AugmentedSeventh FirstInversion: 9 1 3 5
+F AugmentedSeventh SecondInversion: 1 3 5 9
+F AugmentedSeventh ThirdInversion: 3 5 9 1
+F MajorSeventhFlatFive Root: 5 9 11 4
+F MajorSeventhFlatFive FirstInversion: 9 11 4 5
+F MajorSeventhFlatFive SecondInversion: 11 4 5 9
+F MajorSeventhFlatFive ThirdInversion: 4 5 9 11
+F MinorSeventhFlatFive Root: 5 8 11 3
+F MinorSeventhFlatFive FirstInversion: 8 11 3 5
+F MinorSeventhFlatFive SecondInversion: 11 3 5 8
+F MinorSeventhFlatFive ThirdInversion: 3 5 8 11
+F DominantSeventhFlatFive Root: 5 9 11 3
+F DominantSeventhFlatFive FirstInversion: 9 11 3 5
+F DominantSeventhFlatFive SecondInversion: 11 3 5 9
+F DominantSeventhFlatFive ThirdInversion: 3 5 9 11
+F MinorMajorSeventh Root: 5 8 0 4
+F MinorMajorSeventh FirstInversion: 8 0 4 5
+F MinorMajorSeventh SecondInversion: 0 4 5 8
+F MinorMajorSeventh ThirdInversion: 4 5 8 0
+F AugmentedMajorSeventh Root: 5 9 1 4
+F AugmentedMajorSeventh FirstInversion: 9 1 4 5
+F AugmentedMajorSeventh SecondInversion: 1 4 5 9
+F AugmentedMajorSeventh ThirdInversion: 4 5 9 1
+F SuspendedTwoSuspendedFour Root: 5 7 10 0
+F SuspendedTwoSuspendedFour FirstInversion: 7 10 0 5
+F SuspendedTwoSuspendedFour SecondInversion: 10 0 5 7
+F SuspendedTwoSuspendedFour ThirdInversion: 0 5 7 10
+Fb Major Root: 4 8 11
+Fb Major FirstInversion: 8 11 4
+Fb Major SecondInversion: 11 4 8
+Fb Major ThirdInversion: 4 8 11
+Fb Minor Root: 4 7 11
+Fb Minor FirstInversion: 7 11 4
+Fb Minor SecondInversion: 11 4 7
+Fb Minor ThirdInversion: 4 7 11
+Fb Diminished Root: 4 7 10
+Fb Diminished FirstInversion: 7 10 4
+Fb Diminished SecondInversion: 10 4 7
+Fb Diminished ThirdInversion: 4 7 10
+Fb Augmented Root: 4 8 0
+Fb Augmented FirstInversion: 8 0 4
+Fb Augmented SecondInversion: 0 4 8
+Fb Augmented ThirdInversion: 4 8 0
+Fb SuspendedTwo Root: 4 6 11
+Fb SuspendedTwo FirstInversion: 6 11 4
+Fb SuspendedTwo SecondInversion: 11 4 6
+Fb SuspendedTwo ThirdInversion: 4 6 11
+Fb SuspendedFour Root: 4 9 11
+Fb SuspendedFour FirstInversion: 9 11 4
+Fb SuspendedFour SecondInversion: 11 4 9
+Fb SuspendedFour ThirdInversion: 4 9 11
+Fb FlatFive Root: 4 8 10
+Fb FlatFive FirstInversion: 8 10 4
+Fb FlatFive SecondInversion: 10 4 8
+Fb FlatFive ThirdInversion: 4 8 10
+Fb SuspendedTwoFlatFive Root: 4 6 10
+Fb SuspendedTwoFlatFive FirstInversion: 6 10 4
+Fb SuspendedTwoFlatFive SecondInversion: 10 4 6
+Fb SuspendedTwoFlatFive ThirdInversion: 4 6 10
+Fb DominantSeventh Root: 4 8 11 2
+Fb DominantSeventh FirstInversion: 8 11 2 4
+Fb DominantSeventh SecondInversion: 11 2 4 8
+Fb DominantSeventh ThirdInversion: 2 4 8 11
+Fb MajorSeventh Root: 4 8 11 3
+Fb MajorSeventh FirstInversion: 8 11 3 4
+Fb MajorSeventh SecondInversion: 11 3 4 8
+Fb MajorSeventh ThirdInversion: 3 4 8 11
+Fb MinorSeventh Root: 4 7 11 2
+Fb MinorSeventh FirstInversion: 7 11 2 4
+Fb MinorSeventh SecondInversion: 11 2 4 7
+Fb MinorSeventh ThirdInversion: 2 4 7 11
+Fb DiminishedSeventh Root: 4 7 10 1
+Fb DiminishedSeventh FirstInversion: 7 10 1 4
+Fb DiminishedSeventh SecondInversion: 10 1 4 7
+Fb DiminishedSeventh ThirdInversion: 1 4 7 10
+Fb AugmentedSeventh Root: 4 8 0 2
+Fb AugmentedSeventh FirstInversion: 8 0 2 4
+Fb AugmentedSeventh SecondInversion: 0 2 4 8
+Fb AugmentedSeventh ThirdInversion: 2 4 8 0
+Fb MajorSeventhFlatFive Root: 4 8 10 3
+Fb MajorSeventhFlatFive FirstInversion: 8 10 3 4
+Fb MajorSeventhFlatFive SecondInversion: 10 3 4 8
+Fb MajorSeventhFlatFive ThirdInversion: 3 4 8 10
+Fb MinorSeventhFlatFive Root: 4 7 10 2
+Fb MinorSeventhFlatFive FirstInversion: 7 10 2 4
+Fb MinorSeventhFlatFive SecondInversion: 10 2 4 7
+Fb MinorSeventhFlatFive ThirdInversion: 2 4 7 10
+Fb DominantSeventhFlatFive Root: 4 8 10 2
+Fb DominantSeventhFlatFive FirstInversion: 8 10 2 4
+Fb DominantSeventhFlatFive SecondInversion: 10 2 4 8
+Fb DominantSeventhFlatFive ThirdInversion: 2 4 8 10
+Fb MinorMajorSeventh Root: 4 7 11 3
+Fb MinorMajorSeventh FirstInversion: 7 11 3 4
+Fb MinorMajorSeventh SecondInversion: 11 3 4 7
+Fb MinorMajorSeventh ThirdInversion: 3 4 7 11
+Fb AugmentedMajorSeventh Root: 4 8 0 3
+Fb AugmentedMajorSeventh FirstInversion: 8 0 3 4
+Fb AugmentedMajorSeventh SecondInversion: 0 3 4 8
+Fb AugmentedMajorSeventh ThirdInversion: 3 4 8 0
+Fb SuspendedTwoSuspendedFour Root: 4 6 9 11
+Fb SuspendedTwoSuspendedFour FirstInversion: 6 9 11 4
+Fb SuspendedTwoSuspendedFour SecondInversion: 9 11 4 6
+Fb SuspendedTwoSuspendedFour ThirdInversion: 11 4 6 9
+F# Major Root: 6 10 1
+F# Major FirstInversion: 10 1 6
+F# Major SecondInversion: 1 6 10
+F# Major ThirdInversion: 6 10 1
+F# Minor Root: 6 9 1
+F# Minor FirstInversion: 9 1 6
+F# Minor SecondInversion: 1 6 9
+F# Minor ThirdInversion: 6 9 1
+F# Diminished Root: 6 9 0
+F# Diminished FirstInversion: 9 0 6
+F# Diminished SecondInversion: 0 6 9
+F# Diminished ThirdInversion: 6 9 0
+F# Augmented Root: 6 10 2
+F# Augmented FirstInversion: 10 2 6
+F# Augmented SecondInversion: 2 6 10
+F# Augmented ThirdInversion: 6 10 2
+F# SuspendedTwo Root: 6 8 1
+F# SuspendedTwo FirstInversion: 8 1 6
+F# SuspendedTwo SecondInversion: 1 6 8
+F# SuspendedTwo ThirdInversion: 6 8 1
+F# SuspendedFour Root: 6 11 1
+F# SuspendedFour FirstInversion: 11 1 6
+F# SuspendedFour SecondInversion: 1 6 11
+F# SuspendedFour ThirdInversion: 6 11 1
+F# FlatFive Root: 6 10 0
+F# FlatFive FirstInversion: 10 0 6
+F# FlatFive SecondInversion: 0 6 10
+F# FlatFive ThirdInversion: 6 10 0
+F# SuspendedTwoFlatFive Root: 6 8 0
+F# SuspendedTwoFlatFive FirstInversion: 8 0 6
+F# SuspendedTwoFlatFive SecondInversion: 0 6 8
+F# SuspendedTwoFlatFive ThirdInversion: 6 8 0
+F# DominantSeventh Root: 6 10 1 4
+F# DominantSeventh FirstInversion: 10 1 4 6
+F# DominantSeventh SecondInversion: 1 4 6 10
+F# DominantSeventh ThirdInversion: 4 6 10 1
+F# MajorSeventh Root: 6 10 1 5
+F# MajorSeventh FirstInversion: 10 1 5 6
+F# MajorSeventh SecondInversion: 1 5 6 10
+F# MajorSeventh ThirdInversion: 5 6 10 1
+F# MinorSeventh Root: 6 9 1 4
+F# MinorSeventh FirstInversion: 9 1 4 6
+F# MinorSeventh SecondInversion: 1 4 6 9
+F# MinorSeventh ThirdInversion: 4 6 9 1
+F# DiminishedSeventh Root: 6 9 0 3
+F# DiminishedSeventh FirstInversion: 9 0 3 6
+F# DiminishedSeventh SecondInversion: 0 3 6 9
+F# DiminishedSeventh ThirdInversion: 3 6 9 0
+F# AugmentedSeventh Root: 6 10 2 4
+F# AugmentedSeventh FirstInversion: 10 2 4 6
+F# AugmentedSeventh SecondInversion: 2 4 6 10
+F# AugmentedSeventh ThirdInversion: 4 6 10 2
+F# MajorSeventhFlatFive Root: 6 10 0 5
+F# MajorSeventhFlatFive FirstInversion: 10 0 5 6
+F# MajorSeventhFlatFive SecondInversion: 0 5 6 10
+F# MajorSeventhFlatFive ThirdInversion: 5 6 10 0
+F# MinorSeventhFlatFive Root: 6 9 0 4
+F# MinorSeventhFlatFive FirstInversion: 9 0 4 6
+F# MinorSeventhFlatFive SecondInversion: 0 4 6 9
+F# MinorSeventhFlatFive ThirdInversion: 4 6 9 0
+F# DominantSeventhFlatFive Root: 6 10 0 4
+F# DominantSeventhFlatFive FirstInversion: 10 0 4 6
+F# DominantSeventhFlatFive SecondInversion: 0 4 6 10
+F# DominantSeventhFlatFive ThirdInversion: 4 6 10 0
+F# MinorMajorSeventh Root: 6 9 1 5
+F# MinorMajorSeventh FirstInversion: 9 1 5 6
+F# MinorMajorSeventh SecondInversion: 1 5 6 9
+F# MinorMajorSeventh ThirdInversion: 5 6 9 1
+F# AugmentedMajorSeventh Root: 6 10 2 5
+F# AugmentedMajorSeventh FirstInversion: 10 2 5 6
+F# AugmentedMajorSeventh SecondInversion: 2 5 6 10
+F# AugmentedMajorSeventh ThirdInversion: 5 6 10 2
+F# SuspendedTwoSuspendedFour Root: 6 8 11 1
+F# SuspendedTwoSuspendedFour FirstInversion: 8 11 1 6
+F# SuspendedTwoSuspendedFour SecondInversion: 11 1 6 8
+F# SuspendedTwoSuspendedFour ThirdInversion: 1 6 8 11
+G Major Root: 7 11 2
+G Major FirstInversion: 11 2 7
+G Major SecondInversion: 2 7 11
+G Major ThirdInversion: 7 11 2
+G Minor Root: 7 10 2
+G Minor FirstInversion: 10 2 7
+G Minor SecondInversion: 2 7 10
+G Minor ThirdInversion: 7 10 2
+G Diminished Root: 7 10 1
+G Diminished FirstInversion: 10 1 7
+G Diminished SecondInversion: 1 7 10
+G Diminished ThirdInversion: 7 10 1
+G Augmented Root: 7 11 3
+G Augmented FirstInversion: 11 3 7
+G Augmented SecondInversion: 3 7 11
+G Augmented ThirdInversion: 7 11 3
+G SuspendedTwo Root: 7 9 2
+G SuspendedTwo FirstInversion: 9 2 7
+G SuspendedTwo SecondInversion: 2 7 9
+G SuspendedTwo ThirdInversion: 7 9 2
+G SuspendedFour Root: 7 0 2
+G SuspendedFour FirstInversion: 0 2 7
+G SuspendedFour SecondInversion: 2 7 0
+G SuspendedFour ThirdInversion: 7 0 2
+G FlatFive Root: 7 11 1
+G FlatFive FirstInversion: 11 1 7
+G FlatFive SecondInversion: 1 7 11
+G FlatFive ThirdInversion: 7 11 1
+G SuspendedTwoFlatFive Root: 7 9 1
+G SuspendedTwoFlatFive FirstInversion: 9 1 7
+G SuspendedTwoFlatFive SecondInversion: 1 7 9
+G SuspendedTwoFlatFive ThirdInversion: 7 9 1
+G DominantSeventh Root: 7 11 2 5
+G DominantSeventh FirstInversion: 11 2 5 7
+G DominantSeventh SecondInversion: 2 5 7 11
+G DominantSeventh ThirdInversion: 5 7 11 2
+G MajorSeventh Root: 7 11 2 6
+G MajorSeventh FirstInversion: 11 2 6 7
+G MajorSeventh SecondInversion: 2 6 7 11
+G MajorSeventh ThirdInversion: 6 7 11 2
+G MinorSeventh Root: 7 10 2 5
+G MinorSeventh FirstInversion: 10 2 5 7
+G MinorSeventh SecondInversion: 2 5 7 10
+G MinorSeventh ThirdInversion: 5 7 10 2
+G DiminishedSeventh Root: 7 10 1 4
+G DiminishedSeventh FirstInversion: 10 1 4 7
+G DiminishedSeventh SecondInversion: 1 4 7 10
+G DiminishedSeventh ThirdInversion: 4 7 10 1
+G AugmentedSeventh Root: 7 11 3 5
+G AugmentedSeventh FirstInversion: 11 3 5 7
+G AugmentedSeventh SecondInversion: 3 5 7 11
+G AugmentedSeventh ThirdInversion: 5 7 11 3
+G MajorSeventhFlatFive Root: 7 11 1 6
+G MajorSeventhFlatFive FirstInversion: 11 1 6 7
+G MajorSeventhFlatFive SecondInversion: 1 6 7 11
+G MajorSeventhFlatFive ThirdInversion: 6 7 11 1
+G MinorSeventhFlatFive Root: 7 10 1 5
+G MinorSeventhFlatFive FirstInversion: 10 1 5 7
+G MinorSeventhFlatFive SecondInversion: 1 5 7 10
+G MinorSeventhFlatFive ThirdInversion: 5 7 10 1
+G DominantSeventhFlatFive Root: 7 11 1 5
+G DominantSeventhFlatFive FirstInversion: 11 1 5 7
+G DominantSeventhFlatFive SecondInversion: 1 5 7 11
+G DominantSeventhFlatFive ThirdInversion: 5 7 11 1
+G MinorMajorSeventh Root: 7 10 2 6
+G MinorMajorSeventh FirstInversion: 10 2 6 7
+G MinorMajorSeventh SecondInversion: 2 6 7 10
+G MinorMajorSeventh ThirdInversion: 6 7 10 2
+G AugmentedMajorSeventh Root: 7 11 3 6
+G AugmentedMajorSeventh FirstInversion: 11 3 6 7
+G AugmentedMajorSeventh SecondInversion: 3 6 7 11
+G AugmentedMajorSeventh ThirdInversion: 6 7 11 3
+G SuspendedTwoSuspendedFour Root: 7 9 0 2
+G SuspendedTwoSuspendedFour FirstInversion: 9 0 2 7
+G SuspendedTwoSuspendedFour SecondInversion: 0 2 7 9
+G SuspendedTwoSuspendedFour ThirdInversion: 2 7 9 0
+Gb Major Root: 6 10 1
+Gb Major FirstInversion: 10 1 6
+Gb Major SecondInversion: 1 6 10
+Gb Major ThirdInversion: 6 10 1
+Gb Minor Root: 6 9 1
+Gb Minor FirstInversion: 9 1 6
+Gb Minor SecondInversion: 1 6 9
+Gb Minor ThirdInversion: 6 9 1
+Gb Diminished Root: 6 9 0
+Gb Diminished FirstInversion: 9 0 6
+Gb Diminished SecondInversion: 0 6 9
+Gb Diminished ThirdInversion: 6 9 0
+Gb Augmented Root: 6 10 2
+Gb Augmented FirstInversion: 10 2 6
+Gb Augmented SecondInversion: 2 6 10
+Gb Augmented ThirdInversion: 6 10 2
+Gb SuspendedTwo Root: 6 8 1
+Gb SuspendedTwo FirstInversion: 8 1 6
+Gb SuspendedTwo SecondInversion: 1 6 8
+Gb SuspendedTwo ThirdInversion: 6 8 1
+Gb SuspendedFour Root: 6 11 1
+Gb SuspendedFour FirstInversion: 11 1 6
+Gb SuspendedFour SecondInversion: 1 6 11
+Gb SuspendedFour ThirdInversion: 6 11 1
+Gb FlatFive Root: 6 10 0
+Gb FlatFive FirstInversion: 10 0 6
+Gb FlatFive SecondInversion: 0 6 10
+Gb FlatFive ThirdInversion: 6 10 0
+Gb SuspendedTwoFlatFive Root: 6 8 0
+Gb SuspendedTwoFlatFive FirstInversion: 8 0 6
+Gb SuspendedTwoFlatFive SecondInversion: 0 6 8
+Gb SuspendedTwoFlatFive ThirdInversion: 6 8 0
+Gb DominantSeventh Root: 6 10 1 4
+Gb DominantSeventh FirstInversion: 10 1 4 6
+Gb DominantSeventh SecondInversion: 1 4 6 10
+Gb DominantSeventh ThirdInversion: 4 6 10 1
+Gb MajorSeventh Root: 6 10 1 5
+Gb MajorSeventh FirstInversion: 10 1 5 6
+Gb MajorSeventh SecondInversion: 1 5 6 10
+Gb MajorSeventh ThirdInversion: 5 6 10 1
+Gb MinorSeventh Root: 6 9 1 4
+Gb MinorSeventh FirstInversion: 9 1 4 6
+Gb MinorSeventh SecondInversion: 1 4 6 9
+Gb MinorSeventh ThirdInversion: 4 6 9 1
+Gb DiminishedSeventh Root: 6 9 0 3
+Gb DiminishedSeventh FirstInversion: 9 0 3 6
+Gb DiminishedSeventh SecondInversion: 0 3 6 9
+Gb DiminishedSeventh ThirdInversion: 3 6 9 0
+Gb AugmentedSeventh Root: 6 10 2 4
+Gb AugmentedSeventh FirstInversion: 10 2 4 6
+Gb AugmentedSeventh SecondInversion: 2 4 6 10
+Gb AugmentedSeventh ThirdInversion: 4 6 10 2
+Gb MajorSeventhFlatFive Root: 6 10 0 5
+Gb MajorSeventhFlatFive FirstInversion: 10 0 5 6
+Gb MajorSeventhFlatFive SecondInversion: 0 5 6 10
+Gb MajorSeventhFlatFive ThirdInversion: 5 6 10 0
+Gb MinorSeventhFlatFive Root: 6 9 0 4
+Gb MinorSeventhFlatFive FirstInversion: 9 0 4 6
+Gb MinorSeventhFlatFive SecondInversion: 0 4 6 9
+Gb MinorSeventhFlatFive ThirdInversion: 4 6 9 0
+Gb DominantSeventhFlatFive Root: 6 10 0 4
+Gb DominantSeventhFlatFive FirstInversion: 10 0 4 6
+Gb DominantSeventhFlatFive SecondInversion: 0 4 6 10
+Gb DominantSeventhFlatFive ThirdInversion: 4 6 10 0
+Gb MinorMajorSeventh Root: 6 9 1 5
+Gb MinorMajorSeventh FirstInversion: 9 1 5 6
+Gb MinorMajorSeventh SecondInversion: 1 5 6 9
+Gb MinorMajorSeventh ThirdInversion: 5 6 9 1
+Gb AugmentedMajorSeventh Root: 6 10 2 5
+Gb AugmentedMajorSeventh FirstInversion: 10 2 5 6
+Gb AugmentedMajorSeventh SecondInversion: 2 5 6 10
+Gb AugmentedMajorSeventh ThirdInversion: 5 6 10 2
+Gb SuspendedTwoSuspendedFour Root: 6 8 11 1
+Gb SuspendedTwoSuspendedFour FirstInversion: 8 11 1 6
+Gb SuspendedTwoSuspendedFour SecondInversion: 11 1 6 8
+Gb SuspendedTwoSuspendedFour ThirdInversion: 1 6 8 11
+G# Major Root: 8 0 3
+G# Major FirstInversion: 0 3 8
+G# Major SecondInversion: 3 8 0
+G# Major ThirdInversion: 8 0 3
+G# Minor Root: 8 11 3
+G# Minor FirstInversion: 11 3 8
+G# Minor SecondInversion: 3 8 11
+G# Minor ThirdInversion: 8 11 3
+G# Diminished Root: 8 11 2
+G# Diminished FirstInversion: 11 2 8
+G# Diminished SecondInversion: 2 8 11
+G# Diminished ThirdInversion: 8 11 2
+G# Augmented Root: 8 0 4
+G# Augmented FirstInversion: 0 4 8
+G# Augmented SecondInversion: 4 8 0
+G# Augmented ThirdInversion: 8 0 4
+G# SuspendedTwo Root: 8 10 3
+G# SuspendedTwo FirstInversion: 10 3 8
+G# SuspendedTwo SecondInversion: 3 8 10
+G# SuspendedTwo ThirdInversion: 8 10 3
+G# SuspendedFour Root: 8 1 3
+G# SuspendedFour FirstInversion: 1 3 8
+G# SuspendedFour SecondInversion: 3 8 1
+G# SuspendedFour ThirdInversion: 8 1 3
+G# FlatFive Root: 8 0 2
+G# FlatFive FirstInversion: 0 2 8
+G# FlatFive SecondInversion: 2 8 0
+G# FlatFive ThirdInversion: 8 0 2
+G# SuspendedTwoFlatFive Root: 8 10 2
+G# SuspendedTwoFlatFive FirstInversion: 10 2 8
+G# SuspendedTwoFlatFive SecondInversion: 2 8 10
+G# SuspendedTwoFlatFive ThirdInversion: 8 10 2
+G# DominantSeventh Root: 8 0 3 6
+G# DominantSeventh FirstInversion: 0 3 6 8
+G# DominantSeventh SecondInversion: 3 6 8 0
+G# DominantSeventh ThirdInversion: 6 8 0 3
+G# MajorSeventh Root: 8 0 3 7
+G# MajorSeventh FirstInversion: 0 3 7 8
+G# MajorSeventh SecondInversion: 3 7 8 0
+G# MajorSeventh ThirdInversion: 7 8 0 3
+G# MinorSeventh Root: 8 11 3 6
+G# MinorSeventh FirstInversion: 11 3 6 8
+G# MinorSeventh SecondInversion: 3 6 8 11
+G# MinorSeventh ThirdInversion: 6 8 11 3
+G# DiminishedSeventh Root: 8 11 2 5
+G# DiminishedSeventh FirstInversion: 11 2 5 8
+G# DiminishedSeventh SecondInversion: 2 5 8 11
+G# DiminishedSeventh ThirdInversion: 5 8 11 2
+G# AugmentedSeventh Root: 8 0 4 6
+G# AugmentedSeventh FirstInversion: 0 4 6 8
+G# AugmentedSeventh SecondInversion: 4 6 8 0
+G# AugmentedSeventh ThirdInversion: 6 8 0 4
+G# MajorSeventhFlatFive Root: 8 0 2 7
+G# MajorSeventhFlatFive FirstInversion: 0 2 7 8
+G# MajorSeventhFlatFive SecondInversion: 2 7 8 0
+G# MajorSeventhFlatFive ThirdInversion: 7 8 0 2
+G# MinorSeventhFlatFive Root: 8 11 2 6
+G# MinorSeventhFlatFive FirstInversion: 11 2 6 8
+G# MinorSeventhFlatFive SecondInversion: 2 6 8 11
+G# MinorSeventhFlatFive ThirdInversion: 6 8 11 2
+G# DominantSeventhFlatFive Root: 8 0 2 6
+G# DominantSeventhFlatFive FirstInversion: 0 2 6 8
+G# DominantSeventhFlatFive SecondInversion: 2 6 8 0
+G# DominantSeventhFlatFive ThirdInversion: 6 8 0 2
+G# MinorMajorSeventh Root: 8 11 3 7
+G# MinorMajorSeventh FirstInversion: 11 3 7 8
+G# MinorMajorSeventh SecondInversion: 3 7 8 11
+G# MinorMajorSeventh ThirdInversion: 7 8 11 3
+G# AugmentedMajorSeventh Root: 8 0 4 7
+G# AugmentedMajorSeventh FirstInversion: 0 4 7 8
+G# AugmentedMajorSeventh SecondInversion: 4 7 8 0
+G# AugmentedMajorSeventh ThirdInversion: 7 8 0 4
+G# SuspendedTwoSuspendedFour Root: 8 10 1 3
+G# SuspendedTwoSuspendedFour FirstInversion: 10 1 3 8
+G# SuspendedTwoSuspendedFour SecondInversion: 1 3 8 10
+G# SuspendedTwoSuspendedFour ThirdInversion: 3 8 10 1

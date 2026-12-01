@@ -41,6 +41,10 @@ pub fn next_note_letter(note_letter: &NoteLetter) -> NoteLetter {
     }
 }
 
+pub(crate) fn letter_position(letter: NoteLetter) -> usize {
+    all_note_letters().iter().position(|&l| l == letter).unwrap()
+}
+
 #[derive(Debug, Copy, Clone, Eq, PartialEq, Hash)]
 pub enum NoteAccidental{
     Natural,
