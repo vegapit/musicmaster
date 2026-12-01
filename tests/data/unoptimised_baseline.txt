@@ -1,0 +1,663 @@
+C Major 0: C D E F G A B
+C Major 1: C D D# F G A A#
+C Major 2: C C# D# F G G# A#
+C Major 3: C D E F# G A B
+C Major 4: C D E F G A A#
+C Major 5: C D D# F G G# A#
+C Major 6: C C# D# F F# G# A#
+C MelodicMinor 0: C D D# F G A B
+C MelodicMinor 1: C C# D# F G A A#
+C MelodicMinor 2: C D E F# G# A B
+C MelodicMinor 3: C D E F# G A A#
+C MelodicMinor 4: C D E F G G# A#
+C MelodicMinor 5: C D D# F F# G# A#
+C MelodicMinor 6: C C# D# E F# G# A#
+C HarmonicMajor 0: C D E F G G# B
+C HarmonicMajor 1: C D D# F F# A A#
+C HarmonicMajor 2: C C# D# E G G# A#
+C HarmonicMajor 3: C D D# F# G A B
+C HarmonicMajor 4: C C# E F G A A#
+C HarmonicMajor 5: C D# E F# G# A B
+C HarmonicMajor 6: C C# D# F F# G# A
+C HarmonicMinor 0: C D D# F G G# B
+C HarmonicMinor 1: C C# D# F F# A A#
+C HarmonicMinor 2: C D E F G# A B
+C HarmonicMinor 3: C D D# F# G A A#
+C HarmonicMinor 4: C C# E F G G# A#
+C HarmonicMinor 5: C D# E F# G A B
+C HarmonicMinor 6: C C# D# E F# G# A
+C DoubleHarmonic 0: C C# E F G G# B
+C DoubleHarmonic 1: C D# E F# G A# B
+C DoubleHarmonic 2: C C# D# E G G# A
+C DoubleHarmonic 3: C D D# F# G G# B
+C DoubleHarmonic 4: C C# E F F# A A#
+C DoubleHarmonic 5: C D# E F G# A B
+C DoubleHarmonic 6: C C# D F F# G# A
+C Diminished 0: C D D# F F# G# A B
+C Diminished 1: C C# D# E F# G A A#
+C WholeTone 0: C D E F# G# A#
+C Chromatic 0: C C# D D# E F F# G G# A
+C# Major 0: C# D# F F# G# A# C
+C# Major 1: C# D# E F# G# A# B
+C# Major 2: C# D E F# G# A B
+C# Major 3: C# D# F G G# A# C
+C# Major 4: C# D# F F# G# A# B
+C# Major 5: C# D# E F# G# A B
+C# Major 6: C# D E F# G A B
+C# MelodicMinor 0: C# D# E F# G# A# C
+C# MelodicMinor 1: C# D E F# G# A# B
+C# MelodicMinor 2: C# D# F G A A# C
+C# MelodicMinor 3: C# D# F G G# A# B
+C# MelodicMinor 4: C# D# F F# G# A B
+C# MelodicMinor 5: C# D# E F# G A B
+C# MelodicMinor 6: C# D E F G A B
+C# HarmonicMajor 0: C# D# F F# G# A C
+C# HarmonicMajor 1: C# D# E F# G A# B
+C# HarmonicMajor 2: C# D E F G# A B
+C# HarmonicMajor 3: C# D# E G G# A# C
+C# HarmonicMajor 4: C# D F F# G# A# B
+C# HarmonicMajor 5: C# E F G A A# C
+C# HarmonicMajor 6: C# D E F# G A A#
+C# HarmonicMinor 0: C# D# E F# G# A C
+C# HarmonicMinor 1: C# D E F# G A# B
+C# HarmonicMinor 2: C# D# F F# A A# C
+C# HarmonicMinor 3: C# D# E G G# A# B
+C# HarmonicMinor 4: C# D F F# G# A B
+C# HarmonicMinor 5: C# E F G G# A# C
+C# HarmonicMinor 6: C# D E F G A A#
+C# DoubleHarmonic 0: C# D F F# G# A C
+C# DoubleHarmonic 1: C# E F G G# B C
+C# DoubleHarmonic 2: C# D E F G# A A#
+C# DoubleHarmonic 3: C# D# E G G# A C
+C# DoubleHarmonic 4: C# D F F# G A# B
+C# DoubleHarmonic 5: C# E F F# A A# C
+C# DoubleHarmonic 6: C# D D# F# G A A#
+C# Diminished 0: C# D# E F# G A A# C
+C# Diminished 1: C# D E F G G# A# B
+C# WholeTone 0: C# D# F G A B
+C# Chromatic 0: C# D D# E F F# G G# A A#
+Db Major 0: Db D# F F# G# A# C
+Db Major 1: Db D# E F# G# A# B
+Db Major 2: Db D E F# G# A B
+Db Major 3: Db D# F G G# A# C
+Db Major 4: Db D# F F# G# A# B
+Db Major 5: Db D# E F# G# A B
+Db Major 6: Db D E F# G A B
+Db MelodicMinor 0: Db D# E F# G# A# C
+Db MelodicMinor 1: Db D E F# G# A# B
+Db MelodicMinor 2: Db D# F G A A# C
+Db MelodicMinor 3: Db D# F G G# A# B
+Db MelodicMinor 4: Db D# F F# G# A B
+Db MelodicMinor 5: Db D# E F# G A B
+Db MelodicMinor 6: Db D E F G A B
+Db HarmonicMajor 0: Db D# F F# G# A C
+Db HarmonicMajor 1: Db D# E F# G A# B
+Db HarmonicMajor 2: Db D E F G# A B
+Db HarmonicMajor 3: Db D# E G G# A# C
+Db HarmonicMajor 4: Db D F F# G# A# B
+Db HarmonicMajor 5: Db E F G A A# C
+Db HarmonicMajor 6: Db D E F# G A A#
+Db HarmonicMinor 0: Db D# E F# G# A C
+Db HarmonicMinor 1: Db D E F# G A# B
+Db HarmonicMinor 2: Db D# F F# A A# C
+Db HarmonicMinor 3: Db D# E G G# A# B
+Db HarmonicMinor 4: Db D F F# G# A B
+Db HarmonicMinor 5: Db E F G G# A# C
+Db HarmonicMinor 6: Db D E F G A A#
+Db DoubleHarmonic 0: Db D F F# G# A C
+Db DoubleHarmonic 1: Db E F G G# B C
+Db DoubleHarmonic 2: Db D E F G# A A#
+Db DoubleHarmonic 3: Db D# E G G# A C
+Db DoubleHarmonic 4: Db D F F# G A# B
+Db DoubleHarmonic 5: Db E F F# A A# C
+Db DoubleHarmonic 6: Db D D# F# G A A#
+Db Diminished 0: Db D# E F# G A A# C
+Db Diminished 1: Db D E F G G# A# B
+Db WholeTone 0: Db D# F G A B
+Db Chromatic 0: Db D D# E F F# G G# A A#
+D Major 0: D E F# G A B C#
+D Major 1: D E F G A B C
+D Major 2: D D# F G A A# C
+D Major 3: D E F# G# A B C#
+D Major 4: D E F# G A B C
+D Major 5: D E F G A A# C
+D Major 6: D D# F G G# A# C
+D MelodicMinor 0: D E F G A B C#
+D MelodicMinor 1: D D# F G A B C
+D MelodicMinor 2: D E F# G# A# B C#
+D MelodicMinor 3: D E F# G# A B C
+D MelodicMinor 4: D E F# G A A# C
+D MelodicMinor 5: D E F G G# A# C
+D MelodicMinor 6: D D# F F# G# A# C
+D HarmonicMajor 0: D E F# G A A# C#
+D HarmonicMajor 1: D E F G G# B C
+D HarmonicMajor 2: D D# F F# A A# C
+D HarmonicMajor 3: D E F G# A B C#
+D HarmonicMajor 4: D D# F# G A B C
+D HarmonicMajor 5: D F F# G# A# B C#
+D HarmonicMajor 6: D D# F G G# A# B
+D HarmonicMinor 0: D E F G A A# C#
+D HarmonicMinor 1: D D# F G G# B C
+D HarmonicMinor 2: D E F# G A# B C#
+D HarmonicMinor 3: D E F G# A B C
+D HarmonicMinor 4: D D# F# G A A# C
+D HarmonicMinor 5: D F F# G# A B C#
+D HarmonicMinor 6: D D# F F# G# A# B
+D DoubleHarmonic 0: D D# F# G A A# C#
+D DoubleHarmonic 1: D F F# G# A C C#
+D DoubleHarmonic 2: D D# F F# A A# B
+D DoubleHarmonic 3: D E F G# A A# C#
+D DoubleHarmonic 4: D D# F# G G# B C
+D DoubleHarmonic 5: D F F# G A# B C#
+D DoubleHarmonic 6: D D# E G G# A# B
+D Diminished 0: D E F G G# A# B C#
+D Diminished 1: D D# F F# G# A B C
+D WholeTone 0: D E F# G# A# C
+D Chromatic 0: D D# E F F# G G# A A# B
+D# Major 0: D# F G G# A# C D
+D# Major 1: D# F F# G# A# C C#
+D# Major 2: D# E F# G# A# B C#
+D# Major 3: D# F G A A# C D
+D# Major 4: D# F G G# A# C C#
+D# Major 5: D# F F# G# A# B C#
+D# Major 6: D# E F# G# A B C#
+D# MelodicMinor 0: D# F F# G# A# C D
+D# MelodicMinor 1: D# E F# G# A# C C#
+D# MelodicMinor 2: D# F G A B C D
+D# MelodicMinor 3: D# F G A A# C C#
+D# MelodicMinor 4: D# F G G# A# B C#
+D# MelodicMinor 5: D# F F# G# A B C#
+D# MelodicMinor 6: D# E F# G A B C#
+D# HarmonicMajor 0: D# F G G# A# B D
+D# HarmonicMajor 1: D# F F# G# A C C#
+D# HarmonicMajor 2: D# E F# G A# B C#
+D# HarmonicMajor 3: D# F F# A A# C D
+D# HarmonicMajor 4: D# E G G# A# C C#
+D# HarmonicMajor 5: D# F# G A B C D
+D# HarmonicMajor 6: D# E F# G# A B C
+D# HarmonicMinor 0: D# F F# G# A# B D
+D# HarmonicMinor 1: D# E F# G# A C C#
+D# HarmonicMinor 2: D# F G G# B C D
+D# HarmonicMinor 3: D# F F# A A# C C#
+D# HarmonicMinor 4: D# E G G# A# B C#
+D# HarmonicMinor 5: D# F# G A A# C D
+D# HarmonicMinor 6: D# E F# G A B C
+D# DoubleHarmonic 0: D# E G G# A# B D
+D# DoubleHarmonic 1: D# F# G A A# C# D
+D# DoubleHarmonic 2: D# E F# G A# B C
+D# DoubleHarmonic 3: D# F F# A A# B D
+D# DoubleHarmonic 4: D# E G G# A C C#
+D# DoubleHarmonic 5: D# F# G G# B C D
+D# DoubleHarmonic 6: D# E F G# A B C
+D# Diminished 0: D# F F# G# A B C D
+D# Diminished 1: D# E F# G A A# C C#
+D# WholeTone 0: D# F G A B C#
+D# Chromatic 0: D# E F F# G G# A A# B C
+Eb Major 0: Eb F G G# A# C D
+Eb Major 1: Eb F F# G# A# C C#
+Eb Major 2: Eb E F# G# A# B C#
+Eb Major 3: Eb F G A A# C D
+Eb Major 4: Eb F G G# A# C C#
+Eb Major 5: Eb F F# G# A# B C#
+Eb Major 6: Eb E F# G# A B C#
+Eb MelodicMinor 0: Eb F F# G# A# C D
+Eb MelodicMinor 1: Eb E F# G# A# C C#
+Eb MelodicMinor 2: Eb F G A B C D
+Eb MelodicMinor 3: Eb F G A A# C C#
+Eb MelodicMinor 4: Eb F G G# A# B C#
+Eb MelodicMinor 5: Eb F F# G# A B C#
+Eb MelodicMinor 6: Eb E F# G A B C#
+Eb HarmonicMajor 0: Eb F G G# A# B D
+Eb HarmonicMajor 1: Eb F F# G# A C C#
+Eb HarmonicMajor 2: Eb E F# G A# B C#
+Eb HarmonicMajor 3: Eb F F# A A# C D
+Eb HarmonicMajor 4: Eb E G G# A# C C#
+Eb HarmonicMajor 5: Eb F# G A B C D
+Eb HarmonicMajor 6: Eb E F# G# A B C
+Eb HarmonicMinor 0: Eb F F# G# A# B D
+Eb HarmonicMinor 1: Eb E F# G# A C C#
+Eb HarmonicMinor 2: Eb F G G# B C D
+Eb HarmonicMinor 3: Eb F F# A A# C C#
+Eb HarmonicMinor 4: Eb E G G# A# B C#
+Eb HarmonicMinor 5: Eb F# G A A# C D
+Eb HarmonicMinor 6: Eb E F# G A B C
+Eb DoubleHarmonic 0: Eb E G G# A# B D
+Eb DoubleHarmonic 1: Eb F# G A A# C# D
+Eb DoubleHarmonic 2: Eb E F# G A# B C
+Eb DoubleHarmonic 3: Eb F F# A A# B D
+Eb DoubleHarmonic 4: Eb E G G# A C C#
+Eb DoubleHarmonic 5: Eb F# G G# B C D
+Eb DoubleHarmonic 6: Eb E F G# A B C
+Eb Diminished 0: Eb F F# G# A B C D
+Eb Diminished 1: Eb E F# G A A# C C#
+Eb WholeTone 0: Eb F G A B C#
+Eb Chromatic 0: Eb E F F# G G# A A# B C
+E Major 0: E F# G# A B C# D#
+E Major 1: E F# G A B C# D
+E Major 2: E F G A B C D
+E Major 3: E F# G# A# B C# D#
+E Major 4: E F# G# A B C# D
+E Major 5: E F# G A B C D
+E Major 6: E F G A A# C D
+E MelodicMinor 0: E F# G A B C# D#
+E MelodicMinor 1: E F G A B C# D
+E MelodicMinor 2: E F# G# A# C C# D#
+E MelodicMinor 3: E F# G# A# B C# D
+E MelodicMinor 4: E F# G# A B C D
+E MelodicMinor 5: E F# G A A# C D
+E MelodicMinor 6: E F G G# A# C D
+E HarmonicMajor 0: E F# G# A B C D#
+E HarmonicMajor 1: E F# G A A# C# D
+E HarmonicMajor 2: E F G G# B C D
+E HarmonicMajor 3: E F# G A# B C# D#
+E HarmonicMajor 4: E F G# A B C# D
+E HarmonicMajor 5: E G G# A# C C# D#
+E HarmonicMajor 6: E F G A A# C C#
+E HarmonicMinor 0: E F# G A B C D#
+E HarmonicMinor 1: E F G A A# C# D
+E HarmonicMinor 2: E F# G# A C C# D#
+E HarmonicMinor 3: E F# G A# B C# D
+E HarmonicMinor 4: E F G# A B C D
+E HarmonicMinor 5: E G G# A# B C# D#
+E HarmonicMinor 6: E F G G# A# C C#
+E DoubleHarmonic 0: E F G# A B C D#
+E DoubleHarmonic 1: E G G# A# B D D#
+E DoubleHarmonic 2: E F G G# B C C#
+E DoubleHarmonic 3: E F# G A# B C D#
+E DoubleHarmonic 4: E F G# A A# C# D
+E DoubleHarmonic 5: E G G# A C C# D#
+E DoubleHarmonic 6: E F F# A A# C C#
+E Diminished 0: E F# G A A# C C# D#
+E Diminished 1: E F G G# A# B C# D
+E WholeTone 0: E F# G# A# C D
+E Chromatic 0: E F F# G G# A A# B C C#
+F Major 0: F G A A# C D E
+F Major 1: F G G# A# C D D#
+F Major 2: F F# G# A# C C# D#
+F Major 3: F G A B C D E
+F Major 4: F G A A# C D D#
+F Major 5: F G G# A# C C# D#
+F Major 6: F F# G# A# B C# D#
+F MelodicMinor 0: F G G# A# C D E
+F MelodicMinor 1: F F# G# A# C D D#
+F MelodicMinor 2: F G A B C# D E
+F MelodicMinor 3: F G A B C D D#
+F MelodicMinor 4: F G A A# C C# D#
+F MelodicMinor 5: F G G# A# B C# D#
+F MelodicMinor 6: F F# G# A B C# D#
+F HarmonicMajor 0: F G A A# C C# E
+F HarmonicMajor 1: F G G# A# B D D#
+F HarmonicMajor 2: F F# G# A C C# D#
+F HarmonicMajor 3: F G G# B C D E
+F HarmonicMajor 4: F F# A A# C D D#
+F HarmonicMajor 5: F G# A B C# D E
+F HarmonicMajor 6: F F# G# A# B C# D
+F HarmonicMinor 0: F G G# A# C C# E
+F HarmonicMinor 1: F F# G# A# B D D#
+F HarmonicMinor 2: F G A A# C# D E
+F HarmonicMinor 3: F G G# B C D D#
+F HarmonicMinor 4: F F# A A# C C# D#
+F HarmonicMinor 5: F G# A B C D E
+F HarmonicMinor 6: F F# G# A B C# D
+F DoubleHarmonic 0: F F# A A# C C# E
+F DoubleHarmonic 1: F G# A B C D# E
+F DoubleHarmonic 2: F F# G# A C C# D
+F DoubleHarmonic 3: F G G# B C C# E
+F DoubleHarmonic 4: F F# A A# B D D#
+F DoubleHarmonic 5: F G# A A# C# D E
+F DoubleHarmonic 6: F F# G A# B C# D
+F Diminished 0: F G G# A# B C# D E
+F Diminished 1: F F# G# A B C D D#
+F WholeTone 0: F G A B C# D#
+F Chromatic 0: F F# G G# A A# B C C# D
+F# Major 0: F# G# A# B C# D# F
+F# Major 1: F# G# A B C# D# E
+F# Major 2: F# G A B C# D E
+F# Major 3: F# G# A# C C# D# F
+F# Major 4: F# G# A# B C# D# E
+F# Major 5: F# G# A B C# D E
+F# Major 6: F# G A B C D E
+F# MelodicMinor 0: F# G# A B C# D# F
+F# MelodicMinor 1: F# G A B C# D# E
+F# MelodicMinor 2: F# G# A# C D D# F
+F# MelodicMinor 3: F# G# A# C C# D# E
+F# MelodicMinor 4: F# G# A# B C# D E
+F# MelodicMinor 5: F# G# A B C D E
+F# MelodicMinor 6: F# G A A# C D E
+F# HarmonicMajor 0: F# G# A# B C# D F
+F# HarmonicMajor 1: F# G# A B C D# E
+F# HarmonicMajor 2: F# G A A# C# D E
+F# HarmonicMajor 3: F# G# A C C# D# F
+F# HarmonicMajor 4: F# G A# B C# D# E
+F# HarmonicMajor 5: F# A A# C D D# F
+F# HarmonicMajor 6: F# G A B C D D#
+F# HarmonicMinor 0: F# G# A B C# D F
+F# HarmonicMinor 1: F# G A B C D# E
+F# HarmonicMinor 2: F# G# A# B D D# F
+F# HarmonicMinor 3: F# G# A C C# D# E
+F# HarmonicMinor 4: F# G A# B C# D E
+F# HarmonicMinor 5: F# A A# C C# D# F
+F# HarmonicMinor 6: F# G A A# C D D#
+F# DoubleHarmonic 0: F# G A# B C# D F
+F# DoubleHarmonic 1: F# A A# C C# E F
+F# DoubleHarmonic 2: F# G A A# C# D D#
+F# DoubleHarmonic 3: F# G# A C C# D F
+F# DoubleHarmonic 4: F# G A# B C D# E
+F# DoubleHarmonic 5: F# A A# B D D# F
+F# DoubleHarmonic 6: F# G G# B C D D#
+F# Diminished 0: F# G# A B C D D# F
+F# Diminished 1: F# G A A# C C# D# E
+F# WholeTone 0: F# G# A# C D E
+F# Chromatic 0: F# G G# A A# B C C# D D#
+Gb Major 0: Gb G# A# B C# D# F
+Gb Major 1: Gb G# A B C# D# E
+Gb Major 2: Gb G A B C# D E
+Gb Major 3: Gb G# A# C C# D# F
+Gb Major 4: Gb G# A# B C# D# E
+Gb Major 5: Gb G# A B C# D E
+Gb Major 6: Gb G A B C D E
+Gb MelodicMinor 0: Gb G# A B C# D# F
+Gb MelodicMinor 1: Gb G A B C# D# E
+Gb MelodicMinor 2: Gb G# A# C D D# F
+Gb MelodicMinor 3: Gb G# A# C C# D# E
+Gb MelodicMinor 4: Gb G# A# B C# D E
+Gb MelodicMinor 5: Gb G# A B C D E
+Gb MelodicMinor 6: Gb G A A# C D E
+Gb HarmonicMajor 0: Gb G# A# B C# D F
+Gb HarmonicMajor 1: Gb G# A B C D# E
+Gb HarmonicMajor 2: Gb G A A# C# D E
+Gb HarmonicMajor 3: Gb G# A C C# D# F
+Gb HarmonicMajor 4: Gb G A# B C# D# E
+Gb HarmonicMajor 5: Gb A A# C D D# F
+Gb HarmonicMajor 6: Gb G A B C D D#
+Gb HarmonicMinor 0: Gb G# A B C# D F
+Gb HarmonicMinor 1: Gb G A B C D# E
+Gb HarmonicMinor 2: Gb G# A# B D D# F
+Gb HarmonicMinor 3: Gb G# A C C# D# E
+Gb HarmonicMinor 4: Gb G A# B C# D E
+Gb HarmonicMinor 5: Gb A A# C C# D# F
+Gb HarmonicMinor 6: Gb G A A# C D D#
+Gb DoubleHarmonic 0: Gb G A# B C# D F
+Gb DoubleHarmonic 1: Gb A A# C C# E F
+Gb DoubleHarmonic 2: Gb G A A# C# D D#
+Gb DoubleHarmonic 3: Gb G# A C C# D F
+Gb DoubleHarmonic 4: Gb G A# B C D# E
+Gb DoubleHarmonic 5: Gb A A# B D D# F
+Gb DoubleHarmonic 6: Gb G G# B C D D#
+Gb Diminished 0: Gb G# A B C D D# F
+Gb Diminished 1: Gb G A A# C C# D# E
+Gb WholeTone 0: Gb G# A# C D E
+Gb Chromatic 0: Gb G G# A A# B C C# D D#
+G Major 0: G A B C D E F#
+G Major 1: G A A# C D E F
+G Major 2: G G# A# C D D# F
+G Major 3: G A B C# D E F#
+G Major 4: G A B C D E F
+G Major 5: G A A# C D D# F
+G Major 6: G G# A# C C# D# F
+G MelodicMinor 0: G A A# C D E F#
+G MelodicMinor 1: G G# A# C D E F
+G MelodicMinor 2: G A B C# D# E F#
+G MelodicMinor 3: G A B C# D E F
+G MelodicMinor 4: G A B C D D# F
+G MelodicMinor 5: G A A# C C# D# F
+G MelodicMinor 6: G G# A# B C# D# F
+G HarmonicMajor 0: G A B C D D# F#
+G HarmonicMajor 1: G A A# C C# E F
+G HarmonicMajor 2: G G# A# B D D# F
+G HarmonicMajor 3: G A A# C# D E F#
+G HarmonicMajor 4: G G# B C D E F
+G HarmonicMajor 5: G A# B C# D# E F#
+G HarmonicMajor 6: G G# A# C C# D# E
+G HarmonicMinor 0: G A A# C D D# F#
+G HarmonicMinor 1: G G# A# C C# E F
+G HarmonicMinor 2: G A B C D# E F#
+G HarmonicMinor 3: G A A# C# D E F
+G HarmonicMinor 4: G G# B C D D# F
+G HarmonicMinor 5: G A# B C# D E F#
+G HarmonicMinor 6: G G# A# B C# D# E
+G DoubleHarmonic 0: G G# B C D D# F#
+G DoubleHarmonic 1: G A# B C# D F F#
+G DoubleHarmonic 2: G G# A# B D D# E
+G DoubleHarmonic 3: G A A# C# D D# F#
+G DoubleHarmonic 4: G G# B C C# E F
+G DoubleHarmonic 5: G A# B C D# E F#
+G DoubleHarmonic 6: G G# A C C# D# E
+G Diminished 0: G A A# C C# D# E F#
+G Diminished 1: G G# A# B C# D E F
+G WholeTone 0: G A B C# D# F
+G Chromatic 0: G G# A A# B C C# D D# E
+G# Major 0: G# A# C C# D# F G
+G# Major 1: G# A# B C# D# F F#
+G# Major 2: G# A B C# D# E F#
+G# Major 3: G# A# C D D# F G
+G# Major 4: G# A# C C# D# F F#
+G# Major 5: G# A# B C# D# E F#
+G# Major 6: G# A B C# D E F#
+G# MelodicMinor 0: G# A# B C# D# F G
+G# MelodicMinor 1: G# A B C# D# F F#
+G# MelodicMinor 2: G# A# C D E F G
+G# MelodicMinor 3: G# A# C D D# F F#
+G# MelodicMinor 4: G# A# C C# D# E F#
+G# MelodicMinor 5: G# A# B C# D E F#
+G# MelodicMinor 6: G# A B C D E F#
+G# HarmonicMajor 0: G# A# C C# D# E G
+G# HarmonicMajor 1: G# A# B C# D F F#
+G# HarmonicMajor 2: G# A B C D# E F#
+G# HarmonicMajor 3: G# A# B D D# F G
+G# HarmonicMajor 4: G# A C C# D# F F#
+G# HarmonicMajor 5: G# B C D E F G
+G# HarmonicMajor 6: G# A B C# D E F
+G# HarmonicMinor 0: G# A# B C# D# E G
+G# HarmonicMinor 1: G# A B C# D F F#
+G# HarmonicMinor 2: G# A# C C# E F G
+G# HarmonicMinor 3: G# A# B D D# F F#
+G# HarmonicMinor 4: G# A C C# D# E F#
+G# HarmonicMinor 5: G# B C D D# F G
+G# HarmonicMinor 6: G# A B C D E F
+G# DoubleHarmonic 0: G# A C C# D# E G
+G# DoubleHarmonic 1: G# B C D D# F# G
+G# DoubleHarmonic 2: G# A B C D# E F
+G# DoubleHarmonic 3: G# A# B D D# E G
+G# DoubleHarmonic 4: G# A C C# D F F#
+G# DoubleHarmonic 5: G# B C C# E F G
+G# DoubleHarmonic 6: G# A A# C# D E F
+G# Diminished 0: G# A# B C# D E F G
+G# Diminished 1: G# A B C D D# F F#
+G# WholeTone 0: G# A# C D E F#
+G# Chromatic 0: G# A A# B C C# D D# E F
+Ab Major 0: Ab A# C C# D# F G
+Ab Major 1: Ab A# B C# D# F F#
+Ab Major 2: Ab A B C# D# E F#
+Ab Major 3: Ab A# C D D# F G
+Ab Major 4: Ab A# C C# D# F F#
+Ab Major 5: Ab A# B C# D# E F#
+Ab Major 6: Ab A B C# D E F#
+Ab MelodicMinor 0: Ab A# B C# D# F G
+Ab MelodicMinor 1: Ab A B C# D# F F#
+Ab MelodicMinor 2: Ab A# C D E F G
+Ab MelodicMinor 3: Ab A# C D D# F F#
+Ab MelodicMinor 4: Ab A# C C# D# E F#
+Ab MelodicMinor 5: Ab A# B C# D E F#
+Ab MelodicMinor 6: Ab A B C D E F#
+Ab HarmonicMajor 0: Ab A# C C# D# E G
+Ab HarmonicMajor 1: Ab A# B C# D F F#
+Ab HarmonicMajor 2: Ab A B C D# E F#
+Ab HarmonicMajor 3: Ab A# B D D# F G
+Ab HarmonicMajor 4: Ab A C C# D# F F#
+Ab HarmonicMajor 5: Ab B C D E F G
+Ab HarmonicMajor 6: Ab A B C# D E F
+Ab HarmonicMinor 0: Ab A# B C# D# E G
+Ab HarmonicMinor 1: Ab A B C# D F F#
+Ab HarmonicMinor 2: Ab A# C C# E F G
+Ab HarmonicMinor 3: Ab A# B D D# F F#
+Ab HarmonicMinor 4: Ab A C C# D# E F#
+Ab HarmonicMinor 5: Ab B C D D# F G
+Ab HarmonicMinor 6: Ab A B C D E F
+Ab DoubleHarmonic 0: Ab A C C# D# E G
+Ab DoubleHarmonic 1: Ab B C D D# F# G
+Ab DoubleHarmonic 2: Ab A B C D# E F
+Ab DoubleHarmonic 3: Ab A# B D D# E G
+Ab DoubleHarmonic 4: Ab A C C# D F F#
+Ab DoubleHarmonic 5: Ab B C C# E F G
+Ab DoubleHarmonic 6: Ab A A# C# D E F
+Ab Diminished 0: Ab A# B C# D E F G
+Ab Diminished 1: Ab A B C D D# F F#
+Ab WholeTone 0: Ab A# C D E F#
+Ab Chromatic 0: Ab A A# B C C# D D# E F
+A Major 0: A B C# D E F# G#
+A Major 1: A B C D E F# G
+A Major 2: A A# C D E F G
+A Major 3: A B C# D# E F# G#
+A Major 4: A B C# D E F# G
+A Major 5: A B C D E F G
+A Major 6: A A# C D D# F G
+A MelodicMinor 0: A B C D E F# G#
+A MelodicMinor 1: A A# C D E F# G
+A MelodicMinor 2: A B C# D# F F# G#
+A MelodicMinor 3: A B C# D# E F# G
+A MelodicMinor 4: A B C# D E F G
+A MelodicMinor 5: A B C D D# F G
+A MelodicMinor 6: A A# C C# D# F G
+A HarmonicMajor 0: A B C# D E F G#
+A HarmonicMajor 1: A B C D D# F# G
+A HarmonicMajor 2: A A# C C# E F G
+A HarmonicMajor 3: A B C D# E F# G#
+A HarmonicMajor 4: A A# C# D E F# G
+A HarmonicMajor 5: A C C# D# F F# G#
+A HarmonicMajor 6: A A# C D D# F F#
+A HarmonicMinor 0: A B C D E F G#
+A HarmonicMinor 1: A A# C D D# F# G
+A HarmonicMinor 2: A B C# D F F# G#
+A HarmonicMinor 3: A B C D# E F# G
+A HarmonicMinor 4: A A# C# D E F G
+A HarmonicMinor 5: A C C# D# E F# G#
+A HarmonicMinor 6: A A# C C# D# F F#
+A DoubleHarmonic 0: A A# C# D E F G#
+A DoubleHarmonic 1: A C C# D# E G G#
+A DoubleHarmonic 2: A A# C C# E F F#
+A DoubleHarmonic 3: A B C D# E F G#
+A DoubleHarmonic 4: A A# C# D D# F# G
+A DoubleHarmonic 5: A C C# D F F# G#
+A DoubleHarmonic 6: A A# B D D# F F#
+A Diminished 0: A B C D D# F F# G#
+A Diminished 1: A A# C C# D# E F# G
+A WholeTone 0: A B C# D# F G
+A Chromatic 0: A A# B C C# D D# E F F#
+A# Major 0: A# C D D# F G A
+A# Major 1: A# C C# D# F G G#
+A# Major 2: A# B C# D# F F# G#
+A# Major 3: A# C D E F G A
+A# Major 4: A# C D D# F G G#
+A# Major 5: A# C C# D# F F# G#
+A# Major 6: A# B C# D# E F# G#
+A# MelodicMinor 0: A# C C# D# F G A
+A# MelodicMinor 1: A# B C# D# F G G#
+A# MelodicMinor 2: A# C D E F# G A
+A# MelodicMinor 3: A# C D E F G G#
+A# MelodicMinor 4: A# C D D# F F# G#
+A# MelodicMinor 5: A# C C# D# E F# G#
+A# MelodicMinor 6: A# B C# D E F# G#
+A# HarmonicMajor 0: A# C D D# F F# A
+A# HarmonicMajor 1: A# C C# D# E G G#
+A# HarmonicMajor 2: A# B C# D F F# G#
+A# HarmonicMajor 3: A# C C# E F G A
+A# HarmonicMajor 4: A# B D D# F G G#
+A# HarmonicMajor 5: A# C# D E F# G A
+A# HarmonicMajor 6: A# B C# D# E F# G
+A# HarmonicMinor 0: A# C C# D# F F# A
+A# HarmonicMinor 1: A# B C# D# E G G#
+A# HarmonicMinor 2: A# C D D# F# G A
+A# HarmonicMinor 3: A# C C# E F G G#
+A# HarmonicMinor 4: A# B D D# F F# G#
+A# HarmonicMinor 5: A# C# D E F G A
+A# HarmonicMinor 6: A# B C# D E F# G
+A# DoubleHarmonic 0: A# B D D# F F# A
+A# DoubleHarmonic 1: A# C# D E F G# A
+A# DoubleHarmonic 2: A# B C# D F F# G
+A# DoubleHarmonic 3: A# C C# E F F# A
+A# DoubleHarmonic 4: A# B D D# E G G#
+A# DoubleHarmonic 5: A# C# D D# F# G A
+A# DoubleHarmonic 6: A# B C D# E F# G
+A# Diminished 0: A# C C# D# E F# G A
+A# Diminished 1: A# B C# D E F G G#
+A# WholeTone 0: A# C D E F# G#
+A# Chromatic 0: A# B C C# D D# E F F# G
+Bb Major 0: Bb C D D# F G A
+Bb Major 1: Bb C C# D# F G G#
+Bb Major 2: Bb B C# D# F F# G#
+Bb Major 3: Bb C D E F G A
+Bb Major 4: Bb C D D# F G G#
+Bb Major 5: Bb C C# D# F F# G#
+Bb Major 6: Bb B C# D# E F# G#
+Bb MelodicMinor 0: Bb C C# D# F G A
+Bb MelodicMinor 1: Bb B C# D# F G G#
+Bb MelodicMinor 2: Bb C D E F# G A
+Bb MelodicMinor 3: Bb C D E F G G#
+Bb MelodicMinor 4: Bb C D D# F F# G#
+Bb MelodicMinor 5: Bb C C# D# E F# G#
+Bb MelodicMinor 6: Bb B C# D E F# G#
+Bb HarmonicMajor 0: Bb C D D# F F# A
+Bb HarmonicMajor 1: Bb C C# D# E G G#
+Bb HarmonicMajor 2: Bb B C# D F F# G#
+Bb HarmonicMajor 3: Bb C C# E F G A
+Bb HarmonicMajor 4: Bb B D D# F G G#
+Bb HarmonicMajor 5: Bb C# D E F# G A
+Bb HarmonicMajor 6: Bb B C# D# E F# G
+Bb HarmonicMinor 0: Bb C C# D# F F# A
+Bb HarmonicMinor 1: Bb B C# D# E G G#
+Bb HarmonicMinor 2: Bb C D D# F# G A
+Bb HarmonicMinor 3: Bb C C# E F G G#
+Bb HarmonicMinor 4: Bb B D D# F F# G#
+Bb HarmonicMinor 5: Bb C# D E F G A
+Bb HarmonicMinor 6: Bb B C# D E F# G
+Bb DoubleHarmonic 0: Bb B D D# F F# A
+Bb DoubleHarmonic 1: Bb C# D E F G# A
+Bb DoubleHarmonic 2: Bb B C# D F F# G
+Bb DoubleHarmonic 3: Bb C C# E F F# A
+Bb DoubleHarmonic 4: Bb B D D# E G G#
+Bb DoubleHarmonic 5: Bb C# D D# F# G A
+Bb DoubleHarmonic 6: Bb B C D# E F# G
+Bb Diminished 0: Bb C C# D# E F# G A
+Bb Diminished 1: Bb B C# D E F G G#
+Bb WholeTone 0: Bb C D E F# G#
+Bb Chromatic 0: Bb B C C# D D# E F F# G
+B Major 0: B C# D# E F# G# A#
+B Major 1: B C# D E F# G# A
+B Major 2: B C D E F# G A
+B Major 3: B C# D# F F# G# A#
+B Major 4: B C# D# E F# G# A
+B Major 5: B C# D E F# G A
+B Major 6: B C D E F G A
+B MelodicMinor 0: B C# D E F# G# A#
+B MelodicMinor 1: B C D E F# G# A
+B MelodicMinor 2: B C# D# F G G# A#
+B MelodicMinor 3: B C# D# F F# G# A
+B MelodicMinor 4: B C# D# E F# G A
+B MelodicMinor 5: B C# D E F G A
+B MelodicMinor 6: B C D D# F G A
+B HarmonicMajor 0: B C# D# E F# G A#
+B HarmonicMajor 1: B C# D E F G# A
+B HarmonicMajor 2: B C D D# F# G A
+B HarmonicMajor 3: B C# D F F# G# A#
+B HarmonicMajor 4: B C D# E F# G# A
+B HarmonicMajor 5: B D D# F G G# A#
+B HarmonicMajor 6: B C D E F G G#
+B HarmonicMinor 0: B C# D E F# G A#
+B HarmonicMinor 1: B C D E F G# A
+B HarmonicMinor 2: B C# D# E G G# A#
+B HarmonicMinor 3: B C# D F F# G# A
+B HarmonicMinor 4: B C D# E F# G A
+B HarmonicMinor 5: B D D# F F# G# A#
+B HarmonicMinor 6: B C D D# F G G#
+B DoubleHarmonic 0: B C D# E F# G A#
+B DoubleHarmonic 1: B D D# F F# A A#
+B DoubleHarmonic 2: B C D D# F# G G#
+B DoubleHarmonic 3: B C# D F F# G A#
+B DoubleHarmonic 4: B C D# E F G# A
+B DoubleHarmonic 5: B D D# E G G# A#
+B DoubleHarmonic 6: B C C# E F G G#
+B Diminished 0: B C# D E F G G# A#
+B Diminished 1: B C D D# F F# G# A
+B WholeTone 0: B C# D# F G A
+B Chromatic 0: B C C# D D# E F F# G G#

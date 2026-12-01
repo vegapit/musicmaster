@@ -1,6 +1,6 @@
 use std::fmt;
 use std::convert::TryFrom;
-use crate::{Note, Interval, Chord, next_note_letter};
+use crate::{Note, NoteLetter, NoteAccidental, Interval, Chord, all_note_letters, all_note_accidentals};
 
 #[derive(Debug, PartialEq, Clone)]
 pub enum Scale{
@@ -134,29 +134,44 @@ impl Mode {
         None
     }
 
-    /// Get the notes of the scale
+    /// Get the notes of the scale.
+    ///
+    /// With `optimise = false` every note is spelled by repeatedly stepping up a semitone
+    /// (naturals and sharps only, except where `Note::next` picks otherwise).
+    ///
+    /// With `optimise = true` the pitches are the same but each note is respelled by a search
+    /// over its single-accidental spellings (natural, sharp or flat; never double accidentals).
+    /// The root keeps the spelling it was given. A spelling is valid when:
+    /// 1. Letters never go backwards, counting cyclically from the root's letter, so the
+    ///    sequence never wraps back onto the root's letter.
+    /// 2. It uses as many distinct letters as possible: `min(n, 7)` for a scale of `n` notes.
+    ///    Heptatonic scales therefore get one letter per degree, 8-note scales repeat one
+    ///    letter, and 6-note scales skip one.
+    ///
+    /// Among valid spellings the best is chosen by comparing, in order:
+    /// 1. Fewest letters short of `min(n, 7)`. This relaxes rule 2 only when no spelling meets
+    ///    it (e.g. Gb Dorian would need Bbb), one letter at a time.
+    /// 2. Fewest notes after the root that reuse the root's letter with an accidental
+    ///    (C diminished must not end on Cb or C#).
+    /// 3. Fewest accidentals against the preferred direction: flats for a flat root, sharps
+    ///    for a sharp root. A natural root tries both directions and keeps the better result,
+    ///    sharps winning a tie.
+    /// 4. Fewest accidentals.
+    /// 5. Remaining ties go to the spelling whose repeated or skipped letters come earliest.
+    ///
+    /// If no spelling satisfies rule 1 (e.g. D# melodic minor, whose last note D natural would
+    /// need C##), the last note may sit on the root's letter an octave up, and the same
+    /// comparison applies. If that fails too, the unoptimised spelling is returned.
     pub fn get_notes(&self, optimise: bool) -> Vec<Note> {
         let intervals = self.get_intervals(); 
         let mut res = vec![ self.root_note.clone() ];
+        for i in 0..intervals.len() {
+            let note = intervals[i].apply( &res[i] );
+            res.push( note );
+        }
         if optimise {
-            let mut target_note_letter = next_note_letter( &self.root_note.get_letter() );
-            for i in 0..intervals.len() {
-                let note = intervals[i].apply( &res[i] );
-                let spelled = if target_note_letter == note.get_letter() {
-                    note
-                } else {
-                    // Falls back to the unoptimised spelling when no single-accidental spelling fits the letter
-                    note.equivalents().into_iter()
-                        .find(|eq_note| eq_note.get_letter() == target_note_letter)
-                        .unwrap_or( note )
-                };
-                res.push( spelled );
-                target_note_letter = next_note_letter( &target_note_letter );
-            }
-        } else {
-            for i in 0..intervals.len() {
-                let note = intervals[i].apply( &res[i] );
-                res.push( note );
+            if let Some(spelled) = spell_optimised( &self.root_note, &res ) {
+                return spelled;
             }
         }
         res
@@ -227,6 +242,105 @@ impl Mode {
             }
         }
         None
+    }
+}
+
+type SpellingCost = (usize, usize, usize, usize);
+
+fn letter_position(letter: NoteLetter) -> usize {
+    all_note_letters().iter().position(|&l| l == letter).unwrap()
+}
+
+fn spell_optimised(root: &Note, plain: &[Note]) -> Option<Vec<Note>> {
+    let directions = match root.get_accidental() {
+        NoteAccidental::Flat => vec![ NoteAccidental::Flat ],
+        NoteAccidental::Sharp => vec![ NoteAccidental::Sharp ],
+        NoteAccidental::Natural => vec![ NoteAccidental::Sharp, NoteAccidental::Flat ]
+    };
+    for allow_octave_wrap in [false, true] {
+        let mut best : Option<(SpellingCost, Vec<Note>)> = None;
+        for &direction in directions.iter() {
+            if let Some(found) = search_spelling( root, plain, direction, allow_octave_wrap ) {
+                if best.as_ref().map_or(true, |b| found.0 < b.0) {
+                    best = Some( found );
+                }
+            }
+        }
+        if best.is_some() {
+            return best.map(|b| b.1);
+        }
+    }
+    None
+}
+
+struct SpellingSearch {
+    target_letters: usize,
+    direction: NoteAccidental,
+    candidates: Vec<Vec<(usize, Note)>>,
+    best: Option<(SpellingCost, Vec<Note>)>
+}
+
+fn search_spelling(root: &Note, plain: &[Note], direction: NoteAccidental, allow_octave_wrap: bool) -> Option<(SpellingCost, Vec<Note>)> {
+    let root_position = letter_position( root.get_letter() );
+    let accidental_rank = |accidental: NoteAccidental| {
+        if accidental == NoteAccidental::Natural { 0 } else if accidental == direction { 1 } else { 2 }
+    };
+    let candidates : Vec<Vec<(usize, Note)>> = plain.iter().skip(1)
+        .map(|pitch| {
+            let mut options : Vec<(usize, Note)> = Vec::new();
+            for letter in all_note_letters() {
+                for accidental in all_note_accidentals() {
+                    let note = Note::new( letter, accidental );
+                    if note == *pitch {
+                        let position = (letter_position(letter) + 7 - root_position) % 7;
+                        options.push( (position, note) );
+                        if allow_octave_wrap && position == 0 {
+                            options.push( (7, note) );
+                        }
+                    }
+                }
+            }
+            options.sort_by_key(|(position, note)| (*position, accidental_rank(note.get_accidental())));
+            options
+        })
+        .collect();
+    let mut search = SpellingSearch {
+        target_letters: plain.len().min(7),
+        direction: direction,
+        candidates: candidates,
+        best: None
+    };
+    let mut current = vec![ root.clone() ];
+    search.descend( &mut current, 0, 1, 0, 0, 0 );
+    search.best
+}
+
+impl SpellingSearch {
+    fn descend(&mut self, current: &mut Vec<Note>, last_position: usize, seen: u8, root_letter_reuse: usize, accidentals: usize, against: usize) {
+        let idx = current.len() - 1;
+        if idx == self.candidates.len() {
+            let cost = (self.target_letters - seen.count_ones() as usize, root_letter_reuse, against, accidentals);
+            if self.best.as_ref().map_or(true, |b| cost < b.0) {
+                self.best = Some( (cost, current.clone()) );
+            }
+            return;
+        }
+        for k in 0..self.candidates[idx].len() {
+            let (position, note) = self.candidates[idx][k];
+            if position < last_position { continue; }
+            let accidental = note.get_accidental();
+            let is_accidental = accidental != NoteAccidental::Natural;
+            current.push( note );
+            self.descend(
+                current,
+                position,
+                seen | (1 << (position % 7)),
+                root_letter_reuse + if position % 7 == 0 && is_accidental { 1 } else { 0 },
+                accidentals + if is_accidental { 1 } else { 0 },
+                against + if is_accidental && accidental != self.direction { 1 } else { 0 }
+            );
+            current.pop();
+        }
     }
 }
 
